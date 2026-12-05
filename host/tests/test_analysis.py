@@ -149,3 +149,85 @@ def test_corner_layout_clears_patch(n, corner):
     for i, (x1, y1, s1) in enumerate(rects):
         for x2, y2, s2 in rects[i + 1:]:
             assert x1 + s1 <= x2 or x2 + s2 <= x1 or y1 + s1 <= y2 or y2 + s2 <= y1
+
+
+def test_host_clock_timing_without_photodiode(tmp_path):
+    """No photodiode on the patch: onsets come from the stimulus log via packet times,
+    within a frame or two, and FBCCA still finds every cued target."""
+    import json
+    from ssvep_host import recorder
+    from ssvep_host.analysis import load_trials
+    from ssvep_host.analysis.report import report
+    folder, segs, t = synth_session(tmp_path, reps=3)
+    z = dict(np.load(folder / "data.npz"))
+    z["raw"][:, 4] = int(0.02 / P.volts_per_code(0))  # unconnected input: flat
+    np.savez_compressed(folder / "data.npz", **z)
+    s = load_trials(folder)
+    assert s["timing"] == "host clock"
+    stims = [x for x in segs if x.kind == "stim"]
+    assert len(s["trials"]) == len(stims)
+    for tr, seg in zip(s["trials"], stims):
+        true_onset = (seg.start / REFRESH + 0.5) * FS   # sample index of the stimulus frame
+        assert abs(tr.onset - true_onset) / FS < 0.025
+    r = analyse(folder)
+    assert r["accuracy"] == 1.0
+    text = report([folder])
+    assert "timing: host clock" in text and "fbcca" in text
+
+
+def test_references_skip_mains_harmonic():
+    from ssvep_host.analysis.cca import references
+    assert references(15.0, 500.0, 100, 4).shape == (100, 6)    # 60 Hz (4th) left out
+    assert references(12.0, 500.0, 100, 4).shape == (100, 8)
+
+
+def test_fbcca_ignores_hum_on_a_mains_harmonic():
+    """Hum at 60 Hz must not make the 15 Hz target (4 x 15 = 60) win."""
+    fs, n = 488.28125, 488
+    t = np.arange(n) / fs
+    rng = np.random.default_rng(1)
+    X = np.stack([np.stack([2 * np.sin(2 * np.pi * 9.0 * t + c) + 500 * np.sin(2 * np.pi * 60 * t)
+                            + rng.normal(0, 2, n) for c in range(4)]) for _ in range(6)])
+    assert (classify(X, [7.0, 9.0, 12.5, 15.0], fs, "fbcca") == 1).all()
+
+
+def test_live_decoder_selects_after_stable_updates():
+    from ssvep_host.online import LiveDecoder
+    fs = 488.28125
+    rng = np.random.default_rng(2)
+    t = np.arange(int(6 * fs)) / fs
+    x = np.stack([3 * np.sin(2 * np.pi * 12.0 * t + c) + rng.normal(0, 3, len(t)) for c in range(4)], 1)
+    dec = LiveDecoder([6.5, 8.5, 12.0, 14.0], fs, stable=3)
+    dec.reset(0)
+    step = int(0.25 * fs)
+    picks = []
+    for end in range(step, len(t), step):
+        d = dec.update(x[max(0, end - int(3 * fs)):end], end)
+        picks.append(None if d is None else d.selected)
+    assert picks[:3] == [None, None, None]          # under 1 s of data since the reset
+    assert picks[-1] == 2
+    first = next(i for i, p in enumerate(picks) if p is not None and p >= 0)
+    assert all(p == 2 for p in picks[first:])        # once chosen, it stays
+
+
+def test_feature_decoder_learns_and_transfers_to_new_frequencies():
+    """Trained on one frequency set, it decodes another (features are frequency-agnostic)."""
+    from ssvep_host.decoder import FeatureDecoder, candidate_features
+    fs, n = 488.28125, 976
+    t = np.arange(n) / fs
+    rng = np.random.default_rng(3)
+
+    def trials(freqs, reps):
+        F, y = [], []
+        for k, f in enumerate(freqs):
+            for _ in range(reps):
+                x = np.stack([1.5 * np.sin(2 * np.pi * 2 * f * t + c) + np.sin(2 * np.pi * f * t)
+                              + rng.normal(0, 4, n) for c in range(4)])
+                F.append(candidate_features(x, freqs, fs))
+                y.append(k)
+        return F, np.array(y)
+
+    F, y = trials([7.0, 9.0, 12.5, 15.0], 6)
+    model = FeatureDecoder().fit(F, y)
+    F2, y2 = trials([6.5, 8.5, 12.0, 14.0], 4)
+    assert np.mean(model.predict_features(F2) == y2) >= 0.9

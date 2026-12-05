@@ -7,10 +7,20 @@ import numpy as np
 from scipy.signal import butter, sosfiltfilt
 
 
-def references(freq: float, fs: float, n: int, harmonics: int = 3) -> np.ndarray:
+MAINS_HZ = 60.0
+
+
+def references(freq: float, fs: float, n: int, harmonics: int = 3,
+               avoid: tuple[float, ...] = (MAINS_HZ,), guard_hz: float = 1.0) -> np.ndarray:
+    """(n, 2 * harmonics) sine/cosine references at freq and its harmonics. A harmonic
+    within guard_hz of mains is left out: the notch removes the EEG there, and what hum
+    survives it (filter edges on a short window, millivolts on a poor contact) would
+    otherwise make that target win (15 Hz x 4 = 60 Hz)."""
     t = np.arange(n) / fs
     cols = []
     for h in range(1, harmonics + 1):
+        if any(abs(h * freq - a) < guard_hz for a in avoid):
+            continue
         cols += [np.sin(2 * np.pi * h * freq * t), np.cos(2 * np.pi * h * freq * t)]
     return np.stack(cols, axis=1)
 
@@ -43,8 +53,21 @@ def fbcca_scores(epoch: np.ndarray, freqs: list[float], fs: float, harmonics: in
     return (w[:, None] * rho**2).sum(0)
 
 
-def classify(X: np.ndarray, freqs: list[float], fs: float, method: str = "fbcca") -> np.ndarray:
+def remove_mains(X: np.ndarray, fs: float, mains: float = 60.0) -> np.ndarray:
+    """Notch out mains and its harmonics. Hum can be hundreds of uV on a poor contact,
+    and a target whose harmonic lands on it (15 Hz x 4 = 60 Hz) would win every trial."""
+    from scipy.signal import filtfilt, iirnotch
+    for f in np.arange(mains, 0.45 * fs, mains):
+        b, a = iirnotch(f, 30.0, fs)
+        X = filtfilt(b, a, X, axis=-1)
+    return X
+
+
+def classify(X: np.ndarray, freqs: list[float], fs: float, method: str = "fbcca",
+             mains: float | None = 60.0) -> np.ndarray:
     """X (trials, channels, samples) -> predicted target index per trial."""
+    if mains and len(X):
+        X = remove_mains(X, fs, mains)
     bank = filter_bank(fs) if method == "fbcca" else None
     out = []
     for ep in X:

@@ -135,6 +135,38 @@ def match_trials(rec: Record, events: list[dict], levels: tuple[float, float] | 
     return trials, notes
 
 
+def has_photodiode(rec: Record, min_swing_v: float = 0.02) -> bool:
+    """True if channel 4 swings like a photodiode on the sync patch (white vs black is
+    hundreds of mV); an unconnected input sits still to within a millivolt."""
+    if P.PD_CHANNEL not in rec.channels:
+        return False
+    lo, hi = pd_levels(rec.channel(P.PD_CHANNEL))
+    return hi - lo > min_swing_v
+
+
+def host_trials(rec: Record, events: list[dict], display_lag_s: float = 1 / 60) -> list[Trial]:
+    """Trials timed from the stimulus log alone, for sessions without a photodiode.
+
+    Each stim_start carries the host time its first frame was swapped to the screen. The
+    host clock is mapped to sample index through the packet arrival times, using each
+    packet's last sample and the earliest-arriving packets (least link delay). Expect
+    errors of ~10-20 ms; harmless for CCA/FBCCA, which ignore phase."""
+    idx = rec.packet_index.astype(float)
+    last = np.r_[idx[1:] - 1, idx[-1] + np.median(np.diff(idx)) - 1] if len(idx) > 1 else idx
+    t = rec.packet_time
+    b, a = np.polyfit(last, t, 1)
+    a += np.min(t - (a + b * last))
+    rests = {e["trial"]: e for e in events if e["kind"] == "rest_start"}
+    out = []
+    for e in events:
+        if e["kind"] != "stim_start":
+            continue
+        on = (e["t_swap"] + display_lag_s - a) / b
+        out.append(Trial(e["trial"], e["target"], e["freq"], float(on), float("nan"),
+                         rests.get(e["trial"], {}).get("drops_in_stim", 0), 0.0))
+    return out
+
+
 def epochs(rec: Record, trials: list[Trial], length_s: float, delay_s: float = 0.14,
            channels=P.EEG_CHANNELS) -> tuple[np.ndarray, np.ndarray]:
     """(trials, channels, samples) EEG starting `delay_s` after each onset (visual latency)."""

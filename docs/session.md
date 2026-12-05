@@ -1,5 +1,25 @@
 # Running a session
 
+## Quick path: survey and training runs (no photodiode needed)
+
+Electrodes on (Oz, O1, O2, POz; reference and DRL on the mastoids), swim cap on, board on
+its battery, USB unplugged. Then from `host/`:
+
+```
+python -m ssvep_host.session survey     # ~3 min: one target, 6 / 7.5 / 10 / 15 Hz in random order
+python -m ssvep_host.session train      # ~4 min: four targets; look at the one outlined in red
+python -m ssvep_host.analysis.report sessions/train-*     # pooled report over all runs
+```
+
+Each command opens the stimulus fullscreen with the scope recording behind it, and prints
+a report when it ends (also saved as `report.txt`): SNR at each frequency during its own
+trials against the other trials, decoding accuracy against window length, and a
+confusion matrix. Without a photodiode, trial onsets come from the host clock (about
+10-20 ms), which is fine for CCA/FBCCA. `--freqs`, `--waveform`, `--trials`, `--stim`
+change the defaults; see `python -m ssvep_host.session -h`.
+
+## Control window
+
 1. **Set up.** Tape the photodiode over the sync patch: the bottom-left corner of the
    screen. Put the electrodes over the back of the head (Oz, O1, O2, POz). Unplug USB.
 2. **Connect.** In the control window, choose BLE, Scan, then Connect, then Start

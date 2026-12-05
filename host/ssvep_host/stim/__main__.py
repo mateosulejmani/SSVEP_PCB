@@ -18,7 +18,7 @@ def main() -> None:
     ap.add_argument("--screen", type=int, default=0)
     ap.add_argument("--windowed", action="store_true")
     ap.add_argument("--waveform", default="square", choices=["square", "sine"])
-    ap.add_argument("--layout", default="corners", choices=["corners", "grid"])
+    ap.add_argument("--layout", default="corners", choices=["corners", "grid", "single"])
     ap.add_argument("--calibrate", action="store_true", help="photodiode patch white/black only")
     a = ap.parse_args()
 

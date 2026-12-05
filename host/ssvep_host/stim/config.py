@@ -28,7 +28,7 @@ class StimConfig:
     patch_corner: str = "bottom-left"  # under the photodiode
     patch_px: int = 60
     onset_marker_frames: int = 3       # patch fully white this many frames at each onset
-    layout: str = "corners"            # "corners": spread to the screen edges; "grid": target x/y
+    layout: str = "corners"            # "corners": screen edges; "grid": target x/y; "single": one centred target, only the cued one shown
     waveform: str = "square"           # "square": full on/off; "sine": smooth, any frequency
     gamma: float = 1.0                 # display gamma; 2.2 makes sine flicker truly sinusoidal
     idle_level: float = 0.5            # target luminance during cue and rest

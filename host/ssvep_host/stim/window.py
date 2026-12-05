@@ -48,6 +48,12 @@ def build_schedule(cfg: StimConfig, refresh: float) -> tuple[list[Segment], list
     return segs, order
 
 
+def live_schedule(cfg: StimConfig, refresh: float) -> list[Segment]:
+    """Live decoding: a dark lead-in, then every target flickers until the window closes."""
+    lead = max(1, round(cfg.lead_in_s * refresh))
+    return [Segment("lead", 0, lead), Segment("free", lead, 10**9)]
+
+
 def calibration_schedule(refresh: float, cycles: int = 3, seconds: float = 2.0) -> list[Segment]:
     n = round(seconds * refresh)
     segs, t = [Segment("black", 0, n)], n
@@ -64,6 +70,9 @@ def target_rects(cfg: StimConfig, w: float, h: float) -> list[tuple[float, float
     stay at least two patch widths in from every edge, so the sync patch in its corner
     always has a black gap around it and the photodiode cannot see a target."""
     n = len(cfg.targets)
+    if cfg.layout == "single":  # one target in the centre; only the cued one is drawn
+        side = min(0.6 * h, w - 6 * cfg.patch_px)
+        return [((w - side) / 2, (h - side) / 2, side)] * n
     if cfg.layout != "corners":
         return [(t.x * w - t.size * h / 2, t.y * h - t.size * h / 2, t.size * h) for t in cfg.targets]
     m = max(0.05 * h, 2 * cfg.patch_px)
@@ -121,11 +130,20 @@ def uneven_frequencies(freqs: list[float], refresh: float, tol: float = 0.02) ->
             or round(refresh / f) % 2]
 
 
-def run_stimulus(mode: str, cfg_dict: dict, events, abort, luminance=None) -> None:
-    """Process entry point. mode: "session" or "calibrate". Events go to `events`
-    (a multiprocessing.Queue) as dicts; setting `abort` (an Event) ends the run."""
+def run_stimulus(mode: str, cfg_dict: dict, events, abort, luminance=None, commands=None,
+                 gaze_from_mouse: bool = False) -> None:
+    """Process entry point. mode: "session", "calibrate" or "live". Events go to `events`
+    (a multiprocessing.Queue) as dicts; setting `abort` (an Event) ends the run.
+
+    live: all targets flicker continuously. `commands` (a Queue) takes dicts
+    {"cue": k} (red outline on target k, -1 = none) and {"select": k} (green outline: the
+    decoder's choice). Each change is reported as a "cue" / "select" event with the swap
+    time of the frame that first showed it. The speller also sends {"labels": [str per
+    target]}, {"text": str} (typed so far), {"prompt": str} and {"progress": [k, 0..1]}
+    (dwell bar beside target k); these are display only and not reported. `luminance` (the simulator's input) follows
+    the gazed target: the one under the mouse with gaze_from_mouse, else the cued one."""
     from PyQt6.QtCore import QRectF, Qt, QTimer
-    from PyQt6.QtGui import QColor, QGuiApplication, QPainter, QPen, QSurfaceFormat
+    from PyQt6.QtGui import QColor, QCursor, QFont, QGuiApplication, QPainter, QPen, QSurfaceFormat
     from PyQt6.QtOpenGL import QOpenGLWindow
 
     cfg = StimConfig.from_dict(cfg_dict)
@@ -152,6 +170,14 @@ def run_stimulus(mode: str, cfg_dict: dict, events, abort, luminance=None) -> No
             self.pending: list[dict] = [] # events for the frame being painted
             self.drops = 0
             self.trial_drops = 0
+            self.cue = -1                 # live: target outlined red (look here)
+            self.selected = -1            # live: decoder's choice, outlined green
+            self.gaze_lum = 0.5           # live + simulator: luminance of the gazed target
+            self.labels: list[str] = []   # speller: text on each target
+            self.text: str | None = None  # speller: typed text, shown in the middle
+            self.prompt = ""              # speller: line above the typed text
+            self.progress = (-1, 0.0)     # speller: (target, 0..1) dwell bar
+            self.fonts: dict[int, QFont] = {}
             self.frameSwapped.connect(self.on_swapped)
 
         # -- timing ------------------------------------------------------------
@@ -186,6 +212,8 @@ def run_stimulus(mode: str, cfg_dict: dict, events, abort, luminance=None) -> No
             if mode == "calibrate":
                 self.schedule = calibration_schedule(self.refresh)
                 order = []
+            elif mode == "live":
+                self.schedule, order = live_schedule(cfg, self.refresh), []
             else:
                 self.schedule, order = build_schedule(cfg, self.refresh)
             self.drops = 0
@@ -234,6 +262,7 @@ def run_stimulus(mode: str, cfg_dict: dict, events, abort, luminance=None) -> No
                     self.drops += f - self.last_f - 1
                     self.trial_drops += f - self.last_f - 1
                 self.last_f = f
+                self.take_commands(f)
                 seg = self.segment_at(f)
                 if seg is None:
                     if not self.pending:
@@ -253,11 +282,112 @@ def run_stimulus(mode: str, cfg_dict: dict, events, abort, luminance=None) -> No
             self.draw_patch(p, patch, w, h)
             p.end()
             if luminance is not None:
-                luminance.value = patch
+                luminance.value = self.gaze_lum if mode == "live" else patch
+
+        def take_commands(self, f: int) -> None:
+            while commands is not None:
+                try:
+                    cmd = commands.get_nowait()
+                except Exception:
+                    return
+                if "labels" in cmd:
+                    self.labels = list(cmd["labels"])
+                if "text" in cmd:
+                    self.text = cmd["text"]
+                if "prompt" in cmd:
+                    self.prompt = cmd["prompt"]
+                if "progress" in cmd:
+                    self.progress = (int(cmd["progress"][0]), float(cmd["progress"][1]))
+                for key in ("cue", "select"):
+                    if key in cmd:
+                        k = int(cmd[key])
+                        attr = "cue" if key == "cue" else "selected"
+                        if getattr(self, attr) != k:
+                            setattr(self, attr, k)
+                            self.pending.append(dict(kind=key, frame=f, target=k,
+                                                     freq=cfg.targets[k].freq if k >= 0 else None,
+                                                     **{x: v for x, v in cmd.items() if x != key}))
+
+        def gazed(self, rects) -> int:
+            if gaze_from_mouse:
+                pos = self.mapFromGlobal(QCursor.pos())
+                for i, (x0, y0, side) in enumerate(rects):
+                    if x0 <= pos.x() <= x0 + side and y0 <= pos.y() <= y0 + side:
+                        return i
+                return -1
+            return self.cue
+
+        def draw_free(self, p: QPainter, seg: Segment, f: int, w: int, h: int) -> float:
+            """Live: every target flickers; outlines show the cue (red) and the choice (green)."""
+            rects = target_rects(cfg, w, h)
+            lums = [target_luminance(t.freq, t.phase, f - seg.start, self.refresh, cfg.waveform)
+                    for t in cfg.targets]
+            for i, (x0, y0, side) in enumerate(rects):
+                rect = QRectF(x0, y0, side, side)
+                p.fillRect(rect, self.level(lums[i]))
+                for k, color, off in ((self.cue, QColor(220, 40, 40), 0.12),
+                                      (self.selected, QColor(40, 200, 70), 0.05)):
+                    if k == i:
+                        pen = QPen(color)
+                        pen.setWidthF(max(4.0, side * 0.035))
+                        p.setPen(pen)
+                        p.drawRect(rect.adjusted(-side * off, -side * off, side * off, side * off))
+            if self.labels or self.text is not None:
+                self.draw_speller(p, rects, w, h)
+            elif 0 <= self.selected < len(cfg.targets):
+                p.setPen(QColor(40, 200, 70))
+                p.setFont(self.font_px(max(18, h // 20)))
+                p.drawText(QRectF(0, 0, w, h), Qt.AlignmentFlag.AlignCenter,
+                           f"{cfg.targets[self.selected].freq:g} Hz")
+            g = self.gazed(rects)
+            self.gaze_lum = lums[g] if 0 <= g < len(lums) else 0.5
+            k = self.cue if self.cue >= 0 else 0
+            return lums[k] if lums else 0.0
+
+        def font_px(self, px: int, bold: bool = False) -> QFont:
+            key = px * 2 + bold
+            if key not in self.fonts:
+                font = QFont()
+                font.setPixelSize(max(8, px))
+                font.setBold(bold)
+                self.fonts[key] = font
+            return self.fonts[key]
+
+        def draw_speller(self, p: QPainter, rects, w: int, h: int) -> None:
+            """Speller: a label on each target, a dwell bar beside the leading one, and the
+            typed text (with the prompt above it) in the middle of the screen."""
+            flags = Qt.AlignmentFlag.AlignCenter | Qt.TextFlag.TextWordWrap
+            for i, (x0, y0, side) in enumerate(rects):
+                label = self.labels[i] if i < len(self.labels) else ""
+                if label:
+                    size = 0.32 if len(label) <= 5 else 0.13
+                    p.setFont(self.font_px(int(side * size), bold=True))
+                    p.setPen(QColor(255, 140, 0))
+                    p.drawText(QRectF(x0 + side * 0.06, y0, side * 0.88, side), flags, label)
+                k, frac = self.progress
+                if k == i and frac > 0:
+                    bar_h = max(8.0, side * 0.06)
+                    top = y0 + side * 1.17 if y0 + side / 2 < h / 2 else y0 - side * 0.17 - bar_h
+                    p.fillRect(QRectF(x0, top, side, bar_h), QColor(60, 60, 60))
+                    p.fillRect(QRectF(x0, top, side * min(frac, 1.0), bar_h), QColor(40, 200, 70))
+            if self.text is not None:
+                mid = QRectF(0, h * 0.40, w, h * 0.14)
+                p.setPen(QColor(240, 240, 240))
+                p.setFont(self.font_px(h // 12))
+                shown = self.text[-18:] + "_"   # steady cursor: a blinking one would flicker too
+                p.drawText(mid, Qt.AlignmentFlag.AlignCenter, shown)
+            if self.prompt:
+                p.setPen(QColor(150, 150, 150))
+                p.setFont(self.font_px(h // 28))
+                p.drawText(QRectF(0, h * 0.30, w, h * 0.09), Qt.AlignmentFlag.AlignCenter, self.prompt)
 
         def draw_targets(self, p: QPainter, seg: Segment, f: int, w: int, h: int) -> float:
+            if seg.kind == "free":
+                return self.draw_free(p, seg, f, w, h)
             patch = 0.0
             for i, (tgt, (x0, y0, side)) in enumerate(zip(cfg.targets, target_rects(cfg, w, h))):
+                if cfg.layout == "single" and i != seg.target:
+                    continue
                 rect = QRectF(x0, y0, side, side)
                 if seg.kind == "stim":
                     lum = target_luminance(tgt.freq, tgt.phase, f - seg.start, self.refresh,
@@ -270,6 +400,10 @@ def run_stimulus(mode: str, cfg_dict: dict, events, abort, luminance=None) -> No
                 else:
                     lum = cfg.idle_level
                 p.fillRect(rect, self.level(lum))
+                if cfg.layout == "single" and seg.kind != "lead":  # fixation point
+                    dot = max(6.0, side * 0.025)
+                    c = rect.center()
+                    p.fillRect(QRectF(c.x() - dot / 2, c.y() - dot / 2, dot, dot), QColor(220, 40, 40))
                 if seg.kind == "cue" and i == seg.target:
                     pen = QPen(QColor(220, 40, 40))
                     pen.setWidthF(max(4.0, side * 0.04))
@@ -286,6 +420,8 @@ def run_stimulus(mode: str, cfg_dict: dict, events, abort, luminance=None) -> No
         def keyPressEvent(self, e) -> None:
             if e.key() == Qt.Key.Key_Escape:
                 abort.set()
+            elif mode == "live" and e.text():
+                send("key", key=e.text())
 
     win = StimWindow()
     screens = QGuiApplication.screens()
@@ -296,6 +432,7 @@ def run_stimulus(mode: str, cfg_dict: dict, events, abort, luminance=None) -> No
         win.show()
     else:
         win.setGeometry(screen.geometry())
-        win.setCursor(Qt.CursorShape.BlankCursor)
+        if not gaze_from_mouse:
+            win.setCursor(Qt.CursorShape.BlankCursor)
         win.showFullScreen()
     app.exec()

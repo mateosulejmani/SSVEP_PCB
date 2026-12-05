@@ -176,7 +176,7 @@ class MainWindow(QMainWindow):
         self.patch_px.setRange(20, 400)
         self.patch_px.setValue(60)
         self.layout_box = QComboBox()
-        self.layout_box.addItems(["corners", "grid"])
+        self.layout_box.addItems(["corners", "grid", "single"])
         self.waveform = QComboBox()
         self.waveform.addItems(["square", "sine"])
         self.gamma = self._spin(1.0, 1.0, 3.0)

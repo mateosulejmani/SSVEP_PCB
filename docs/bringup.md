@@ -30,3 +30,6 @@ no noise, which looks like the INA333 outputs stuck at their low rail. Next: mea
 
 Recordings: [self-test](bench/board1/selftest/selftest.png), [touch](bench/board1/touch/touch.png).
 Raw samples are in each folder's `data.npz`; re-plot with `python -m ssvep_host.bench plot <folder>`.
+
+The full check before electrodes, with the bench supply and function generator, is in
+[bench_test.md](bench_test.md).
