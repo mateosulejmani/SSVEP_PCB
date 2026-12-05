@@ -1,0 +1,106 @@
+{
+ "meta": {
+  "source": "scope",
+  "link": "USB COM6",
+  "mux": "normal",
+  "freq": 10.0,
+  "vin_mvpp": 1.0,
+  "note": "",
+  "started": "20261115-144211",
+  "channels": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "gain_codes": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "fs": 488.28125,
+  "status_at_start": {
+   "fw_version": 1,
+   "flags": 55,
+   "osr_code": 6,
+   "battery_mv": 3736,
+   "adc_id": 10241,
+   "clkin_khz": 8000,
+   "sample_count": 0,
+   "dropped": 0,
+   "crc_errors": 0,
+   "ch_mask": 31,
+   "error": 0,
+   "gain": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "mux": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "status": {
+   "fw_version": 1,
+   "flags": 55,
+   "osr_code": 6,
+   "battery_mv": 3730,
+   "adc_id": 10241,
+   "clkin_khz": 8000,
+   "sample_count": 51135,
+   "dropped": 0,
+   "crc_errors": 0,
+   "ch_mask": 31,
+   "error": 0,
+   "gain": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "mux": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "ina_gain": 501.0,
+  "pd_channel": 4,
+  "eeg_channels": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "samples": 51585,
+  "seconds": 105.64608
+ },
+ "events": []
+}

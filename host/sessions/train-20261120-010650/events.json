@@ -1,0 +1,1008 @@
+{
+ "meta": {
+  "source": "session",
+  "kind": "train",
+  "link": "BLE EA:44:D8:93:0F:13",
+  "note": "",
+  "stim": {
+   "targets": [
+    {
+     "freq": 6.5,
+     "phase": 0.0,
+     "x": 0.3333333333333333,
+     "y": 0.3333333333333333,
+     "size": 0.25
+    },
+    {
+     "freq": 8.5,
+     "phase": 0.0,
+     "x": 0.6666666666666666,
+     "y": 0.3333333333333333,
+     "size": 0.25
+    },
+    {
+     "freq": 12.0,
+     "phase": 0.0,
+     "x": 0.3333333333333333,
+     "y": 0.6666666666666666,
+     "size": 0.25
+    },
+    {
+     "freq": 14.0,
+     "phase": 0.0,
+     "x": 0.6666666666666666,
+     "y": 0.6666666666666666,
+     "size": 0.25
+    }
+   ],
+   "cue_s": 1.0,
+   "stim_s": 4.0,
+   "rest_s": 1.5,
+   "lead_in_s": 3.0,
+   "trials_per_target": 8,
+   "seed": null,
+   "screen": 0,
+   "patch_corner": "bottom-left",
+   "patch_px": 60,
+   "onset_marker_frames": 3,
+   "layout": "corners",
+   "waveform": "sine",
+   "gamma": 1.0,
+   "idle_level": 0.5,
+   "windowed": false
+  },
+  "pd_levels": null,
+  "started": "20261120-010650",
+  "channels": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "gain_codes": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "fs": 488.28125,
+  "status_at_start": {
+   "fw_version": 1,
+   "flags": 43,
+   "osr_code": 6,
+   "battery_mv": 3732,
+   "adc_id": 10241,
+   "clkin_khz": 8000,
+   "sample_count": 15,
+   "dropped": 0,
+   "crc_errors": 0,
+   "ch_mask": 31,
+   "error": 0,
+   "gain": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "mux": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "status": {
+   "fw_version": 1,
+   "flags": 43,
+   "osr_code": 6,
+   "battery_mv": 3717,
+   "adc_id": 10241,
+   "clkin_khz": 8000,
+   "sample_count": 109369,
+   "dropped": 0,
+   "crc_errors": 0,
+   "ch_mask": 31,
+   "error": 0,
+   "gain": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "mux": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "ina_gain": 501.0,
+  "pd_channel": 4,
+  "eeg_channels": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "samples": 109470,
+  "seconds": 224.19456
+ },
+ "events": [
+  {
+   "kind": "refresh",
+   "hz": 60.00065886105643,
+   "measured_hz": 60.4895287210036,
+   "nominal_hz": 60.00065886105643,
+   "vsync_ok": true,
+   "order": [
+    2,
+    1,
+    1,
+    0,
+    0,
+    2,
+    3,
+    1,
+    2,
+    2,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    3,
+    2,
+    0,
+    3,
+    1,
+    2,
+    3,
+    3,
+    1,
+    3,
+    1,
+    3,
+    2,
+    2,
+    0,
+    3
+   ],
+   "waveform": "sine",
+   "uneven": [],
+   "targets": [
+    {
+     "freq": 6.5,
+     "phase": 0.0,
+     "x": 0.3333333333333333,
+     "y": 0.3333333333333333,
+     "size": 0.25
+    },
+    {
+     "freq": 8.5,
+     "phase": 0.0,
+     "x": 0.6666666666666666,
+     "y": 0.3333333333333333,
+     "size": 0.25
+    },
+    {
+     "freq": 12.0,
+     "phase": 0.0,
+     "x": 0.3333333333333333,
+     "y": 0.6666666666666666,
+     "size": 0.25
+    },
+    {
+     "freq": 14.0,
+     "phase": 0.0,
+     "x": 0.6666666666666666,
+     "y": 0.6666666666666666,
+     "size": 0.25
+    }
+   ],
+   "mode": "session"
+  },
+  {
+   "kind": "lead_start",
+   "frame": 0,
+   "trial": -1,
+   "target": -1,
+   "t_swap": 682383.5178513
+  },
+  {
+   "kind": "cue_start",
+   "frame": 180,
+   "trial": 0,
+   "target": 2,
+   "t_swap": 682386.5174558
+  },
+  {
+   "kind": "stim_start",
+   "frame": 240,
+   "trial": 0,
+   "target": 2,
+   "freq": 12.0,
+   "phase": 0.0,
+   "t_swap": 682387.5173534
+  },
+  {
+   "kind": "rest_start",
+   "frame": 480,
+   "trial": 0,
+   "target": 2,
+   "drops_in_stim": 0,
+   "t_swap": 682391.5167095
+  },
+  {
+   "kind": "cue_start",
+   "frame": 570,
+   "trial": 1,
+   "target": 1,
+   "t_swap": 682393.016491
+  },
+  {
+   "kind": "stim_start",
+   "frame": 630,
+   "trial": 1,
+   "target": 1,
+   "freq": 8.5,
+   "phase": 0.0,
+   "t_swap": 682394.0164463
+  },
+  {
+   "kind": "rest_start",
+   "frame": 870,
+   "trial": 1,
+   "target": 1,
+   "drops_in_stim": 0,
+   "t_swap": 682398.0158846
+  },
+  {
+   "kind": "cue_start",
+   "frame": 960,
+   "trial": 2,
+   "target": 1,
+   "t_swap": 682399.5156453
+  },
+  {
+   "kind": "stim_start",
+   "frame": 1020,
+   "trial": 2,
+   "target": 1,
+   "freq": 8.5,
+   "phase": 0.0,
+   "t_swap": 682400.515512
+  },
+  {
+   "kind": "rest_start",
+   "frame": 1260,
+   "trial": 2,
+   "target": 1,
+   "drops_in_stim": 0,
+   "t_swap": 682404.5149559
+  },
+  {
+   "kind": "cue_start",
+   "frame": 1350,
+   "trial": 3,
+   "target": 0,
+   "t_swap": 682406.0147094
+  },
+  {
+   "kind": "stim_start",
+   "frame": 1410,
+   "trial": 3,
+   "target": 0,
+   "freq": 6.5,
+   "phase": 0.0,
+   "t_swap": 682407.0146053
+  },
+  {
+   "kind": "rest_start",
+   "frame": 1650,
+   "trial": 3,
+   "target": 0,
+   "drops_in_stim": 0,
+   "t_swap": 682411.0140833
+  },
+  {
+   "kind": "cue_start",
+   "frame": 1740,
+   "trial": 4,
+   "target": 0,
+   "t_swap": 682412.5138778
+  },
+  {
+   "kind": "stim_start",
+   "frame": 1800,
+   "trial": 4,
+   "target": 0,
+   "freq": 6.5,
+   "phase": 0.0,
+   "t_swap": 682413.5139328
+  },
+  {
+   "kind": "rest_start",
+   "frame": 2040,
+   "trial": 4,
+   "target": 0,
+   "drops_in_stim": 0,
+   "t_swap": 682417.5131294
+  },
+  {
+   "kind": "cue_start",
+   "frame": 2130,
+   "trial": 5,
+   "target": 2,
+   "t_swap": 682419.0129332
+  },
+  {
+   "kind": "stim_start",
+   "frame": 2190,
+   "trial": 5,
+   "target": 2,
+   "freq": 12.0,
+   "phase": 0.0,
+   "t_swap": 682420.0127947
+  },
+  {
+   "kind": "rest_start",
+   "frame": 2430,
+   "trial": 5,
+   "target": 2,
+   "drops_in_stim": 0,
+   "t_swap": 682424.0122704
+  },
+  {
+   "kind": "cue_start",
+   "frame": 2520,
+   "trial": 6,
+   "target": 3,
+   "t_swap": 682425.5119734
+  },
+  {
+   "kind": "stim_start",
+   "frame": 2580,
+   "trial": 6,
+   "target": 3,
+   "freq": 14.0,
+   "phase": 0.0,
+   "t_swap": 682426.5118733
+  },
+  {
+   "kind": "rest_start",
+   "frame": 2820,
+   "trial": 6,
+   "target": 3,
+   "drops_in_stim": 0,
+   "t_swap": 682430.5113328
+  },
+  {
+   "kind": "cue_start",
+   "frame": 2910,
+   "trial": 7,
+   "target": 1,
+   "t_swap": 682432.0112612
+  },
+  {
+   "kind": "stim_start",
+   "frame": 2970,
+   "trial": 7,
+   "target": 1,
+   "freq": 8.5,
+   "phase": 0.0,
+   "t_swap": 682433.0110845
+  },
+  {
+   "kind": "rest_start",
+   "frame": 3210,
+   "trial": 7,
+   "target": 1,
+   "drops_in_stim": 0,
+   "t_swap": 682437.0104591
+  },
+  {
+   "kind": "cue_start",
+   "frame": 3300,
+   "trial": 8,
+   "target": 2,
+   "t_swap": 682438.5102383
+  },
+  {
+   "kind": "stim_start",
+   "frame": 3360,
+   "trial": 8,
+   "target": 2,
+   "freq": 12.0,
+   "phase": 0.0,
+   "t_swap": 682439.5101075
+  },
+  {
+   "kind": "rest_start",
+   "frame": 3600,
+   "trial": 8,
+   "target": 2,
+   "drops_in_stim": 0,
+   "t_swap": 682443.509564
+  },
+  {
+   "kind": "cue_start",
+   "frame": 3690,
+   "trial": 9,
+   "target": 2,
+   "t_swap": 682445.0093155
+  },
+  {
+   "kind": "stim_start",
+   "frame": 3750,
+   "trial": 9,
+   "target": 2,
+   "freq": 12.0,
+   "phase": 0.0,
+   "t_swap": 682446.0094606
+  },
+  {
+   "kind": "rest_start",
+   "frame": 3990,
+   "trial": 9,
+   "target": 2,
+   "drops_in_stim": 0,
+   "t_swap": 682450.0087146
+  },
+  {
+   "kind": "cue_start",
+   "frame": 4080,
+   "trial": 10,
+   "target": 0,
+   "t_swap": 682451.5084841
+  },
+  {
+   "kind": "stim_start",
+   "frame": 4140,
+   "trial": 10,
+   "target": 0,
+   "freq": 6.5,
+   "phase": 0.0,
+   "t_swap": 682452.5084102
+  },
+  {
+   "kind": "rest_start",
+   "frame": 4380,
+   "trial": 10,
+   "target": 0,
+   "drops_in_stim": 0,
+   "t_swap": 682456.5078917
+  },
+  {
+   "kind": "cue_start",
+   "frame": 4470,
+   "trial": 11,
+   "target": 0,
+   "t_swap": 682458.0075312
+  },
+  {
+   "kind": "stim_start",
+   "frame": 4530,
+   "trial": 11,
+   "target": 0,
+   "freq": 6.5,
+   "phase": 0.0,
+   "t_swap": 682459.007396
+  },
+  {
+   "kind": "rest_start",
+   "frame": 4770,
+   "trial": 11,
+   "target": 0,
+   "drops_in_stim": 0,
+   "t_swap": 682463.0068808
+  },
+  {
+   "kind": "cue_start",
+   "frame": 4860,
+   "trial": 12,
+   "target": 1,
+   "t_swap": 682464.5066804
+  },
+  {
+   "kind": "stim_start",
+   "frame": 4920,
+   "trial": 12,
+   "target": 1,
+   "freq": 8.5,
+   "phase": 0.0,
+   "t_swap": 682465.5065201
+  },
+  {
+   "kind": "rest_start",
+   "frame": 5160,
+   "trial": 12,
+   "target": 1,
+   "drops_in_stim": 0,
+   "t_swap": 682469.5059247
+  },
+  {
+   "kind": "cue_start",
+   "frame": 5250,
+   "trial": 13,
+   "target": 0,
+   "t_swap": 682471.0057421
+  },
+  {
+   "kind": "stim_start",
+   "frame": 5310,
+   "trial": 13,
+   "target": 0,
+   "freq": 6.5,
+   "phase": 0.0,
+   "t_swap": 682472.0056758
+  },
+  {
+   "kind": "rest_start",
+   "frame": 5550,
+   "trial": 13,
+   "target": 0,
+   "drops_in_stim": 0,
+   "t_swap": 682476.0050049
+  },
+  {
+   "kind": "cue_start",
+   "frame": 5640,
+   "trial": 14,
+   "target": 0,
+   "t_swap": 682477.5049055
+  },
+  {
+   "kind": "stim_start",
+   "frame": 5700,
+   "trial": 14,
+   "target": 0,
+   "freq": 6.5,
+   "phase": 0.0,
+   "t_swap": 682478.5047625
+  },
+  {
+   "kind": "rest_start",
+   "frame": 5940,
+   "trial": 14,
+   "target": 0,
+   "drops_in_stim": 0,
+   "t_swap": 682482.5042119
+  },
+  {
+   "kind": "cue_start",
+   "frame": 6030,
+   "trial": 15,
+   "target": 1,
+   "t_swap": 682484.0040058
+  },
+  {
+   "kind": "stim_start",
+   "frame": 6090,
+   "trial": 15,
+   "target": 1,
+   "freq": 8.5,
+   "phase": 0.0,
+   "t_swap": 682485.0038456
+  },
+  {
+   "kind": "rest_start",
+   "frame": 6330,
+   "trial": 15,
+   "target": 1,
+   "drops_in_stim": 0,
+   "t_swap": 682489.0034501
+  },
+  {
+   "kind": "cue_start",
+   "frame": 6420,
+   "trial": 16,
+   "target": 3,
+   "t_swap": 682490.5030322
+  },
+  {
+   "kind": "stim_start",
+   "frame": 6480,
+   "trial": 16,
+   "target": 3,
+   "freq": 14.0,
+   "phase": 0.0,
+   "t_swap": 682491.5029138
+  },
+  {
+   "kind": "rest_start",
+   "frame": 6720,
+   "trial": 16,
+   "target": 3,
+   "drops_in_stim": 0,
+   "t_swap": 682495.5023406
+  },
+  {
+   "kind": "cue_start",
+   "frame": 6810,
+   "trial": 17,
+   "target": 2,
+   "t_swap": 682497.002183
+  },
+  {
+   "kind": "stim_start",
+   "frame": 6870,
+   "trial": 17,
+   "target": 2,
+   "freq": 12.0,
+   "phase": 0.0,
+   "t_swap": 682498.0020087
+  },
+  {
+   "kind": "rest_start",
+   "frame": 7110,
+   "trial": 17,
+   "target": 2,
+   "drops_in_stim": 0,
+   "t_swap": 682502.0014958
+  },
+  {
+   "kind": "cue_start",
+   "frame": 7200,
+   "trial": 18,
+   "target": 0,
+   "t_swap": 682503.501224
+  },
+  {
+   "kind": "stim_start",
+   "frame": 7260,
+   "trial": 18,
+   "target": 0,
+   "freq": 6.5,
+   "phase": 0.0,
+   "t_swap": 682504.5010762
+  },
+  {
+   "kind": "rest_start",
+   "frame": 7500,
+   "trial": 18,
+   "target": 0,
+   "drops_in_stim": 0,
+   "t_swap": 682508.5005969
+  },
+  {
+   "kind": "cue_start",
+   "frame": 7590,
+   "trial": 19,
+   "target": 3,
+   "t_swap": 682510.0004612
+  },
+  {
+   "kind": "stim_start",
+   "frame": 7650,
+   "trial": 19,
+   "target": 3,
+   "freq": 14.0,
+   "phase": 0.0,
+   "t_swap": 682511.0004482
+  },
+  {
+   "kind": "rest_start",
+   "frame": 7890,
+   "trial": 19,
+   "target": 3,
+   "drops_in_stim": 0,
+   "t_swap": 682514.999586
+  },
+  {
+   "kind": "cue_start",
+   "frame": 7980,
+   "trial": 20,
+   "target": 1,
+   "t_swap": 682516.499413
+  },
+  {
+   "kind": "stim_start",
+   "frame": 8040,
+   "trial": 20,
+   "target": 1,
+   "freq": 8.5,
+   "phase": 0.0,
+   "t_swap": 682517.4992954
+  },
+  {
+   "kind": "rest_start",
+   "frame": 8280,
+   "trial": 20,
+   "target": 1,
+   "drops_in_stim": 0,
+   "t_swap": 682521.4988325
+  },
+  {
+   "kind": "cue_start",
+   "frame": 8370,
+   "trial": 21,
+   "target": 2,
+   "t_swap": 682522.9985828
+  },
+  {
+   "kind": "stim_start",
+   "frame": 8430,
+   "trial": 21,
+   "target": 2,
+   "freq": 12.0,
+   "phase": 0.0,
+   "t_swap": 682523.9984557
+  },
+  {
+   "kind": "rest_start",
+   "frame": 8670,
+   "trial": 21,
+   "target": 2,
+   "drops_in_stim": 0,
+   "t_swap": 682527.997904
+  },
+  {
+   "kind": "cue_start",
+   "frame": 8760,
+   "trial": 22,
+   "target": 3,
+   "t_swap": 682529.4976819
+  },
+  {
+   "kind": "stim_start",
+   "frame": 8820,
+   "trial": 22,
+   "target": 3,
+   "freq": 14.0,
+   "phase": 0.0,
+   "t_swap": 682530.497543
+  },
+  {
+   "kind": "rest_start",
+   "frame": 9060,
+   "trial": 22,
+   "target": 3,
+   "drops_in_stim": 0,
+   "t_swap": 682534.4969858
+  },
+  {
+   "kind": "cue_start",
+   "frame": 9150,
+   "trial": 23,
+   "target": 3,
+   "t_swap": 682535.9968489
+  },
+  {
+   "kind": "stim_start",
+   "frame": 9210,
+   "trial": 23,
+   "target": 3,
+   "freq": 14.0,
+   "phase": 0.0,
+   "t_swap": 682536.9966193
+  },
+  {
+   "kind": "rest_start",
+   "frame": 9450,
+   "trial": 23,
+   "target": 3,
+   "drops_in_stim": 0,
+   "t_swap": 682540.9960815
+  },
+  {
+   "kind": "cue_start",
+   "frame": 9540,
+   "trial": 24,
+   "target": 1,
+   "t_swap": 682542.4958311
+  },
+  {
+   "kind": "stim_start",
+   "frame": 9600,
+   "trial": 24,
+   "target": 1,
+   "freq": 8.5,
+   "phase": 0.0,
+   "t_swap": 682543.495698
+  },
+  {
+   "kind": "rest_start",
+   "frame": 9840,
+   "trial": 24,
+   "target": 1,
+   "drops_in_stim": 0,
+   "t_swap": 682547.4951677
+  },
+  {
+   "kind": "cue_start",
+   "frame": 9930,
+   "trial": 25,
+   "target": 3,
+   "t_swap": 682548.9949401
+  },
+  {
+   "kind": "stim_start",
+   "frame": 9990,
+   "trial": 25,
+   "target": 3,
+   "freq": 14.0,
+   "phase": 0.0,
+   "t_swap": 682549.9948539
+  },
+  {
+   "kind": "rest_start",
+   "frame": 10230,
+   "trial": 25,
+   "target": 3,
+   "drops_in_stim": 0,
+   "t_swap": 682553.9942334
+  },
+  {
+   "kind": "cue_start",
+   "frame": 10320,
+   "trial": 26,
+   "target": 1,
+   "t_swap": 682555.4940435
+  },
+  {
+   "kind": "stim_start",
+   "frame": 10380,
+   "trial": 26,
+   "target": 1,
+   "freq": 8.5,
+   "phase": 0.0,
+   "t_swap": 682556.4940118
+  },
+  {
+   "kind": "rest_start",
+   "frame": 10620,
+   "trial": 26,
+   "target": 1,
+   "drops_in_stim": 0,
+   "t_swap": 682560.4933569
+  },
+  {
+   "kind": "cue_start",
+   "frame": 10710,
+   "trial": 27,
+   "target": 3,
+   "t_swap": 682561.993181
+  },
+  {
+   "kind": "stim_start",
+   "frame": 10770,
+   "trial": 27,
+   "target": 3,
+   "freq": 14.0,
+   "phase": 0.0,
+   "t_swap": 682562.9930198
+  },
+  {
+   "kind": "rest_start",
+   "frame": 11010,
+   "trial": 27,
+   "target": 3,
+   "drops_in_stim": 0,
+   "t_swap": 682566.9924249
+  },
+  {
+   "kind": "cue_start",
+   "frame": 11100,
+   "trial": 28,
+   "target": 2,
+   "t_swap": 682568.4923199
+  },
+  {
+   "kind": "stim_start",
+   "frame": 11160,
+   "trial": 28,
+   "target": 2,
+   "freq": 12.0,
+   "phase": 0.0,
+   "t_swap": 682569.4923481
+  },
+  {
+   "kind": "rest_start",
+   "frame": 11400,
+   "trial": 28,
+   "target": 2,
+   "drops_in_stim": 0,
+   "t_swap": 682573.4915096
+  },
+  {
+   "kind": "cue_start",
+   "frame": 11490,
+   "trial": 29,
+   "target": 2,
+   "t_swap": 682574.9913363
+  },
+  {
+   "kind": "stim_start",
+   "frame": 11550,
+   "trial": 29,
+   "target": 2,
+   "freq": 12.0,
+   "phase": 0.0,
+   "t_swap": 682575.9911554
+  },
+  {
+   "kind": "rest_start",
+   "frame": 11790,
+   "trial": 29,
+   "target": 2,
+   "drops_in_stim": 0,
+   "t_swap": 682579.9906924
+  },
+  {
+   "kind": "cue_start",
+   "frame": 11880,
+   "trial": 30,
+   "target": 0,
+   "t_swap": 682581.4905914
+  },
+  {
+   "kind": "stim_start",
+   "frame": 11940,
+   "trial": 30,
+   "target": 0,
+   "freq": 6.5,
+   "phase": 0.0,
+   "t_swap": 682582.4904206
+  },
+  {
+   "kind": "rest_start",
+   "frame": 12180,
+   "trial": 30,
+   "target": 0,
+   "drops_in_stim": 0,
+   "t_swap": 682586.4898458
+  },
+  {
+   "kind": "cue_start",
+   "frame": 12270,
+   "trial": 31,
+   "target": 3,
+   "t_swap": 682587.9895914
+  },
+  {
+   "kind": "stim_start",
+   "frame": 12330,
+   "trial": 31,
+   "target": 3,
+   "freq": 14.0,
+   "phase": 0.0,
+   "t_swap": 682588.9893526
+  },
+  {
+   "kind": "rest_start",
+   "frame": 12570,
+   "trial": 31,
+   "target": 3,
+   "drops_in_stim": 0,
+   "t_swap": 682592.9888905
+  },
+  {
+   "kind": "done",
+   "frame": 12660,
+   "drops": 0,
+   "painted": 12661
+  }
+ ]
+}

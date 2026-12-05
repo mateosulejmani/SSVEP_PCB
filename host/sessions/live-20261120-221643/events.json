@@ -1,0 +1,3442 @@
+{
+ "meta": {
+  "source": "live",
+  "kind": "test",
+  "link": "BLE EA:44:D8:93:0F:13",
+  "note": "",
+  "stim": {
+   "targets": [
+    {
+     "freq": 6.5,
+     "phase": 0.0,
+     "x": 0.3333333333333333,
+     "y": 0.3333333333333333,
+     "size": 0.25
+    },
+    {
+     "freq": 8.5,
+     "phase": 0.0,
+     "x": 0.6666666666666666,
+     "y": 0.3333333333333333,
+     "size": 0.25
+    },
+    {
+     "freq": 12.0,
+     "phase": 0.0,
+     "x": 0.3333333333333333,
+     "y": 0.6666666666666666,
+     "size": 0.25
+    },
+    {
+     "freq": 14.0,
+     "phase": 0.0,
+     "x": 0.6666666666666666,
+     "y": 0.6666666666666666,
+     "size": 0.25
+    }
+   ],
+   "cue_s": 1.0,
+   "stim_s": 4.0,
+   "rest_s": 1.5,
+   "lead_in_s": 2.0,
+   "trials_per_target": 5,
+   "seed": null,
+   "screen": 0,
+   "patch_corner": "bottom-left",
+   "patch_px": 60,
+   "onset_marker_frames": 3,
+   "layout": "corners",
+   "waveform": "sine",
+   "gamma": 1.0,
+   "idle_level": 0.5,
+   "windowed": false
+  },
+  "pd_levels": null,
+  "decoder": {
+   "method": "fbcca",
+   "window_s": 2.0,
+   "min_window_s": 1.0,
+   "margin": 0.02,
+   "stable": 3,
+   "step_s": 0.25
+  },
+  "test": {
+   "trials": 5,
+   "timeout": 6.0,
+   "gap": 1.0
+  },
+  "started": "20261120-221643",
+  "channels": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "gain_codes": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "fs": 488.28125,
+  "status_at_start": {
+   "fw_version": 1,
+   "flags": 43,
+   "osr_code": 6,
+   "battery_mv": 3718,
+   "adc_id": 10241,
+   "clkin_khz": 8000,
+   "sample_count": 14,
+   "dropped": 0,
+   "crc_errors": 0,
+   "ch_mask": 31,
+   "error": 0,
+   "gain": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "mux": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "status": {
+   "fw_version": 1,
+   "flags": 43,
+   "osr_code": 6,
+   "battery_mv": 3714,
+   "adc_id": 10241,
+   "clkin_khz": 8000,
+   "sample_count": 44728,
+   "dropped": 0,
+   "crc_errors": 0,
+   "ch_mask": 31,
+   "error": 0,
+   "gain": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "mux": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "ina_gain": 501.0,
+  "pd_channel": 4,
+  "eeg_channels": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "samples": 44925,
+  "seconds": 92.0064
+ },
+ "events": [
+  {
+   "kind": "refresh",
+   "hz": 60.00065886105643,
+   "measured_hz": 60.0661643972707,
+   "nominal_hz": 60.00065886105643,
+   "vsync_ok": true,
+   "order": [],
+   "waveform": "sine",
+   "uneven": [],
+   "targets": [
+    {
+     "freq": 6.5,
+     "phase": 0.0,
+     "x": 0.3333333333333333,
+     "y": 0.3333333333333333,
+     "size": 0.25
+    },
+    {
+     "freq": 8.5,
+     "phase": 0.0,
+     "x": 0.6666666666666666,
+     "y": 0.3333333333333333,
+     "size": 0.25
+    },
+    {
+     "freq": 12.0,
+     "phase": 0.0,
+     "x": 0.3333333333333333,
+     "y": 0.6666666666666666,
+     "size": 0.25
+    },
+    {
+     "freq": 14.0,
+     "phase": 0.0,
+     "x": 0.6666666666666666,
+     "y": 0.6666666666666666,
+     "size": 0.25
+    }
+   ],
+   "mode": "live"
+  },
+  {
+   "kind": "lead_start",
+   "frame": 0,
+   "trial": -1,
+   "target": -1,
+   "t_swap": 758574.4815828
+  },
+  {
+   "kind": "free_start",
+   "frame": 120,
+   "trial": -1,
+   "target": -1,
+   "t_swap": 758576.4813585
+  },
+  {
+   "kind": "decode",
+   "t": 758577.7062562,
+   "end_index": 5370,
+   "scores": [
+    0.1075,
+    0.1322,
+    0.0531,
+    0.0972
+   ],
+   "margin": 0.0246,
+   "selected": -1,
+   "window_s": 1.272
+  },
+  {
+   "kind": "decode",
+   "t": 758578.0540321,
+   "end_index": 5505,
+   "scores": [
+    0.0383,
+    0.0608,
+    0.0585,
+    0.0874
+   ],
+   "margin": 0.0267,
+   "selected": -1,
+   "window_s": 1.548
+  },
+  {
+   "kind": "decode",
+   "t": 758578.3687404,
+   "end_index": 5700,
+   "scores": [
+    0.0429,
+    0.0501,
+    0.0463,
+    0.0837
+   ],
+   "margin": 0.0336,
+   "selected": -1,
+   "window_s": 1.948
+  },
+  {
+   "kind": "cue",
+   "frame": 242,
+   "target": 1,
+   "freq": 8.5,
+   "trial": 0,
+   "t_swap": 758578.5143798
+  },
+  {
+   "kind": "decode",
+   "t": 758579.6736871,
+   "end_index": 6315,
+   "scores": [
+    0.044,
+    0.0964,
+    0.076,
+    0.166
+   ],
+   "margin": 0.0696,
+   "selected": -1,
+   "window_s": 1.145
+  },
+  {
+   "kind": "decode",
+   "t": 758579.9911668,
+   "end_index": 6495,
+   "scores": [
+    0.0325,
+    0.0815,
+    0.0953,
+    0.0913
+   ],
+   "margin": 0.004,
+   "selected": -1,
+   "window_s": 1.513
+  },
+  {
+   "kind": "decode",
+   "t": 758580.3004487,
+   "end_index": 6630,
+   "scores": [
+    0.047,
+    0.09,
+    0.0542,
+    0.0785
+   ],
+   "margin": 0.0115,
+   "selected": -1,
+   "window_s": 1.79
+  },
+  {
+   "kind": "decode",
+   "t": 758580.750054,
+   "end_index": 6810,
+   "scores": [
+    0.0389,
+    0.1554,
+    0.0347,
+    0.0645
+   ],
+   "margin": 0.0909,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 758580.9755297,
+   "end_index": 6960,
+   "scores": [
+    0.0365,
+    0.1784,
+    0.0417,
+    0.0589
+   ],
+   "margin": 0.1195,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 758581.4063272,
+   "end_index": 7140,
+   "scores": [
+    0.0609,
+    0.2911,
+    0.0228,
+    0.0392
+   ],
+   "margin": 0.2302,
+   "selected": 1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "test_trial",
+   "trial": 0,
+   "target": 1,
+   "picked": 1,
+   "latency_s": 2.892018200014718
+  },
+  {
+   "kind": "cue",
+   "frame": 417,
+   "target": -1,
+   "freq": null,
+   "t_swap": 758581.4307562
+  },
+  {
+   "kind": "select",
+   "frame": 417,
+   "target": 1,
+   "freq": 8.5,
+   "t_swap": 758581.4307562
+  },
+  {
+   "kind": "decode",
+   "t": 758581.6333099,
+   "end_index": 7275,
+   "scores": [
+    0.0404,
+    0.2633,
+    0.0254,
+    0.0397
+   ],
+   "margin": 0.2228,
+   "selected": 1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 758582.0860722,
+   "end_index": 7455,
+   "scores": [
+    0.0441,
+    0.1396,
+    0.0376,
+    0.0645
+   ],
+   "margin": 0.0751,
+   "selected": 1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 758582.3252541,
+   "end_index": 7635,
+   "scores": [
+    0.0464,
+    0.1865,
+    0.0284,
+    0.0569
+   ],
+   "margin": 0.1296,
+   "selected": 1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "select",
+   "frame": 478,
+   "target": -1,
+   "freq": null,
+   "t_swap": 758582.4471361
+  },
+  {
+   "kind": "cue",
+   "frame": 478,
+   "target": 0,
+   "freq": 6.5,
+   "trial": 1,
+   "t_swap": 758582.4471361
+  },
+  {
+   "kind": "decode",
+   "t": 758583.5300649,
+   "end_index": 8220,
+   "scores": [
+    0.1172,
+    0.174,
+    0.0586,
+    0.0979
+   ],
+   "margin": 0.0568,
+   "selected": -1,
+   "window_s": 1.069
+  },
+  {
+   "kind": "decode",
+   "t": 758583.8261405,
+   "end_index": 8370,
+   "scores": [
+    0.0967,
+    0.1198,
+    0.0546,
+    0.0746
+   ],
+   "margin": 0.0231,
+   "selected": -1,
+   "window_s": 1.376
+  },
+  {
+   "kind": "decode",
+   "t": 758584.1876169,
+   "end_index": 8535,
+   "scores": [
+    0.0924,
+    0.1074,
+    0.0381,
+    0.0734
+   ],
+   "margin": 0.0149,
+   "selected": -1,
+   "window_s": 1.714
+  },
+  {
+   "kind": "decode",
+   "t": 758584.5649727,
+   "end_index": 8670,
+   "scores": [
+    0.0854,
+    0.1029,
+    0.0488,
+    0.0592
+   ],
+   "margin": 0.0175,
+   "selected": -1,
+   "window_s": 1.991
+  },
+  {
+   "kind": "decode",
+   "t": 758584.8068445,
+   "end_index": 8835,
+   "scores": [
+    0.0992,
+    0.0723,
+    0.071,
+    0.0573
+   ],
+   "margin": 0.027,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 758585.2388139,
+   "end_index": 8985,
+   "scores": [
+    0.1264,
+    0.0524,
+    0.0683,
+    0.046
+   ],
+   "margin": 0.0581,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 758585.4695662,
+   "end_index": 9150,
+   "scores": [
+    0.1408,
+    0.073,
+    0.0737,
+    0.0443
+   ],
+   "margin": 0.067,
+   "selected": 0,
+   "window_s": 2.001
+  },
+  {
+   "kind": "test_trial",
+   "trial": 1,
+   "target": 0,
+   "picked": 0,
+   "latency_s": 3.0225059000076726
+  },
+  {
+   "kind": "cue",
+   "frame": 661,
+   "target": -1,
+   "freq": null,
+   "t_swap": 758585.4967475
+  },
+  {
+   "kind": "select",
+   "frame": 661,
+   "target": 0,
+   "freq": 6.5,
+   "t_swap": 758585.4967475
+  },
+  {
+   "kind": "decode",
+   "t": 758585.8717684,
+   "end_index": 9300,
+   "scores": [
+    0.1145,
+    0.094,
+    0.077,
+    0.054
+   ],
+   "margin": 0.0205,
+   "selected": 0,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 758586.0440955,
+   "end_index": 9450,
+   "scores": [
+    0.092,
+    0.0729,
+    0.0762,
+    0.0572
+   ],
+   "margin": 0.0158,
+   "selected": 0,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 758586.3376022,
+   "end_index": 9600,
+   "scores": [
+    0.1014,
+    0.0403,
+    0.0689,
+    0.0508
+   ],
+   "margin": 0.0324,
+   "selected": 0,
+   "window_s": 2.001
+  },
+  {
+   "kind": "select",
+   "frame": 725,
+   "target": -1,
+   "freq": null,
+   "t_swap": 758586.5632511
+  },
+  {
+   "kind": "cue",
+   "frame": 725,
+   "target": 0,
+   "freq": 6.5,
+   "trial": 2,
+   "t_swap": 758586.5632511
+  },
+  {
+   "kind": "decode",
+   "t": 758587.9011399,
+   "end_index": 10365,
+   "scores": [
+    0.0936,
+    0.0754,
+    0.0816,
+    0.1306
+   ],
+   "margin": 0.0369,
+   "selected": -1,
+   "window_s": 1.366
+  },
+  {
+   "kind": "decode",
+   "t": 758588.2689254,
+   "end_index": 10530,
+   "scores": [
+    0.0707,
+    0.0624,
+    0.0554,
+    0.1024
+   ],
+   "margin": 0.0317,
+   "selected": -1,
+   "window_s": 1.704
+  },
+  {
+   "kind": "decode",
+   "t": 758588.7242875,
+   "end_index": 10710,
+   "scores": [
+    0.0537,
+    0.0486,
+    0.0487,
+    0.0563
+   ],
+   "margin": 0.0026,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 758588.9780226,
+   "end_index": 10875,
+   "scores": [
+    0.0539,
+    0.0439,
+    0.0462,
+    0.0646
+   ],
+   "margin": 0.0108,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 758589.3832359,
+   "end_index": 11025,
+   "scores": [
+    0.0663,
+    0.0578,
+    0.0632,
+    0.0652
+   ],
+   "margin": 0.0012,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 758589.613963,
+   "end_index": 11175,
+   "scores": [
+    0.1059,
+    0.0859,
+    0.0812,
+    0.0534
+   ],
+   "margin": 0.02,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 758590.024478,
+   "end_index": 11355,
+   "scores": [
+    0.1081,
+    0.0883,
+    0.062,
+    0.0434
+   ],
+   "margin": 0.0198,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 758590.2401933,
+   "end_index": 11505,
+   "scores": [
+    0.072,
+    0.0788,
+    0.0588,
+    0.053
+   ],
+   "margin": 0.0069,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 758590.6947135,
+   "end_index": 11685,
+   "scores": [
+    0.1025,
+    0.0586,
+    0.0794,
+    0.0652
+   ],
+   "margin": 0.023,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 758590.9509859,
+   "end_index": 11820,
+   "scores": [
+    0.1103,
+    0.069,
+    0.0502,
+    0.0642
+   ],
+   "margin": 0.0413,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 758591.2387583,
+   "end_index": 11970,
+   "scores": [
+    0.1237,
+    0.0626,
+    0.0737,
+    0.0662
+   ],
+   "margin": 0.05,
+   "selected": 0,
+   "window_s": 2.001
+  },
+  {
+   "kind": "test_trial",
+   "trial": 2,
+   "target": 0,
+   "picked": 0,
+   "latency_s": 4.675578500027768
+  },
+  {
+   "kind": "cue",
+   "frame": 1007,
+   "target": -1,
+   "freq": null,
+   "t_swap": 758591.2626897
+  },
+  {
+   "kind": "select",
+   "frame": 1007,
+   "target": 0,
+   "freq": 6.5,
+   "t_swap": 758591.2626897
+  },
+  {
+   "kind": "decode",
+   "t": 758591.4948275,
+   "end_index": 12120,
+   "scores": [
+    0.0904,
+    0.0558,
+    0.0379,
+    0.0529
+   ],
+   "margin": 0.0346,
+   "selected": 0,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 758591.8881387,
+   "end_index": 12285,
+   "scores": [
+    0.1847,
+    0.0653,
+    0.0358,
+    0.0597
+   ],
+   "margin": 0.1194,
+   "selected": 0,
+   "window_s": 2.001
+  },
+  {
+   "kind": "select",
+   "frame": 1067,
+   "target": -1,
+   "freq": null,
+   "t_swap": 758592.262468
+  },
+  {
+   "kind": "cue",
+   "frame": 1067,
+   "target": 1,
+   "freq": 8.5,
+   "trial": 3,
+   "t_swap": 758592.262468
+  },
+  {
+   "kind": "decode",
+   "t": 758593.5490338,
+   "end_index": 13110,
+   "scores": [
+    0.0515,
+    0.0974,
+    0.0719,
+    0.0945
+   ],
+   "margin": 0.0029,
+   "selected": -1,
+   "window_s": 1.292
+  },
+  {
+   "kind": "decode",
+   "t": 758593.883391,
+   "end_index": 13260,
+   "scores": [
+    0.0466,
+    0.0586,
+    0.061,
+    0.0757
+   ],
+   "margin": 0.0148,
+   "selected": -1,
+   "window_s": 1.599
+  },
+  {
+   "kind": "decode",
+   "t": 758594.2214413,
+   "end_index": 13425,
+   "scores": [
+    0.029,
+    0.1292,
+    0.0373,
+    0.0599
+   ],
+   "margin": 0.0693,
+   "selected": -1,
+   "window_s": 1.937
+  },
+  {
+   "kind": "decode",
+   "t": 758594.5372405,
+   "end_index": 13575,
+   "scores": [
+    0.0401,
+    0.18,
+    0.0573,
+    0.0571
+   ],
+   "margin": 0.1227,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 758594.8349927,
+   "end_index": 13725,
+   "scores": [
+    0.0396,
+    0.2146,
+    0.0511,
+    0.0554
+   ],
+   "margin": 0.1592,
+   "selected": 1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "test_trial",
+   "trial": 3,
+   "target": 1,
+   "picked": 1,
+   "latency_s": 2.5725702000781894
+  },
+  {
+   "kind": "cue",
+   "frame": 1223,
+   "target": -1,
+   "freq": null,
+   "t_swap": 758594.8622313
+  },
+  {
+   "kind": "select",
+   "frame": 1223,
+   "target": 1,
+   "freq": 8.5,
+   "t_swap": 758594.8622313
+  },
+  {
+   "kind": "decode",
+   "t": 758595.1236087,
+   "end_index": 13875,
+   "scores": [
+    0.0428,
+    0.2176,
+    0.0715,
+    0.0384
+   ],
+   "margin": 0.1461,
+   "selected": 1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 758595.4469199,
+   "end_index": 14025,
+   "scores": [
+    0.0268,
+    0.2074,
+    0.0647,
+    0.0287
+   ],
+   "margin": 0.1428,
+   "selected": 1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 758595.7575064,
+   "end_index": 14160,
+   "scores": [
+    0.0383,
+    0.2124,
+    0.0671,
+    0.0335
+   ],
+   "margin": 0.1454,
+   "selected": 1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "select",
+   "frame": 1290,
+   "target": -1,
+   "freq": null,
+   "t_swap": 758595.9786602
+  },
+  {
+   "kind": "cue",
+   "frame": 1290,
+   "target": 0,
+   "freq": 6.5,
+   "trial": 4,
+   "t_swap": 758595.9786602
+  },
+  {
+   "kind": "decode",
+   "t": 758597.2699002,
+   "end_index": 14865,
+   "scores": [
+    0.0748,
+    0.104,
+    0.0714,
+    0.0671
+   ],
+   "margin": 0.0292,
+   "selected": -1,
+   "window_s": 1.206
+  },
+  {
+   "kind": "decode",
+   "t": 758597.4901363,
+   "end_index": 15015,
+   "scores": [
+    0.0677,
+    0.0937,
+    0.0806,
+    0.0554
+   ],
+   "margin": 0.013,
+   "selected": -1,
+   "window_s": 1.513
+  },
+  {
+   "kind": "decode",
+   "t": 758597.8855274,
+   "end_index": 15195,
+   "scores": [
+    0.0962,
+    0.0557,
+    0.057,
+    0.0454
+   ],
+   "margin": 0.0392,
+   "selected": -1,
+   "window_s": 1.882
+  },
+  {
+   "kind": "decode",
+   "t": 758598.1958659,
+   "end_index": 15360,
+   "scores": [
+    0.0641,
+    0.0487,
+    0.0453,
+    0.0341
+   ],
+   "margin": 0.0154,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 758598.6333471,
+   "end_index": 15570,
+   "scores": [
+    0.1685,
+    0.0543,
+    0.0577,
+    0.0269
+   ],
+   "margin": 0.1109,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 758599.1367582,
+   "end_index": 15780,
+   "scores": [
+    0.1591,
+    0.0562,
+    0.0526,
+    0.051
+   ],
+   "margin": 0.103,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 758599.3791256,
+   "end_index": 15945,
+   "scores": [
+    0.1236,
+    0.0569,
+    0.039,
+    0.0463
+   ],
+   "margin": 0.0667,
+   "selected": 0,
+   "window_s": 2.001
+  },
+  {
+   "kind": "test_trial",
+   "trial": 4,
+   "target": 0,
+   "picked": 0,
+   "latency_s": 3.4005156999919564
+  },
+  {
+   "kind": "cue",
+   "frame": 1495,
+   "target": -1,
+   "freq": null,
+   "t_swap": 758599.3947976
+  },
+  {
+   "kind": "select",
+   "frame": 1495,
+   "target": 0,
+   "freq": 6.5,
+   "t_swap": 758599.3947976
+  },
+  {
+   "kind": "decode",
+   "t": 758599.7998482,
+   "end_index": 16095,
+   "scores": [
+    0.1888,
+    0.044,
+    0.0437,
+    0.036
+   ],
+   "margin": 0.1448,
+   "selected": 0,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 758600.0283957,
+   "end_index": 16275,
+   "scores": [
+    0.1011,
+    0.0492,
+    0.0586,
+    0.0338
+   ],
+   "margin": 0.0425,
+   "selected": 0,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 758600.4532589,
+   "end_index": 16425,
+   "scores": [
+    0.1429,
+    0.0539,
+    0.0515,
+    0.0461
+   ],
+   "margin": 0.089,
+   "selected": 0,
+   "window_s": 2.001
+  },
+  {
+   "kind": "select",
+   "frame": 1559,
+   "target": -1,
+   "freq": null,
+   "t_swap": 758600.4613814
+  },
+  {
+   "kind": "cue",
+   "frame": 1559,
+   "target": 1,
+   "freq": 8.5,
+   "trial": 5,
+   "t_swap": 758600.4613814
+  },
+  {
+   "kind": "decode",
+   "t": 758601.7609479,
+   "end_index": 17070,
+   "scores": [
+    0.1112,
+    0.1395,
+    0.1349,
+    0.0715
+   ],
+   "margin": 0.0046,
+   "selected": -1,
+   "window_s": 1.235
+  },
+  {
+   "kind": "decode",
+   "t": 758601.9925314,
+   "end_index": 17205,
+   "scores": [
+    0.0623,
+    0.1233,
+    0.1163,
+    0.0571
+   ],
+   "margin": 0.007,
+   "selected": -1,
+   "window_s": 1.511
+  },
+  {
+   "kind": "decode",
+   "t": 758602.3748187,
+   "end_index": 17385,
+   "scores": [
+    0.054,
+    0.1156,
+    0.0911,
+    0.0478
+   ],
+   "margin": 0.0245,
+   "selected": -1,
+   "window_s": 1.88
+  },
+  {
+   "kind": "decode",
+   "t": 758602.606078,
+   "end_index": 17535,
+   "scores": [
+    0.0369,
+    0.1159,
+    0.0649,
+    0.0379
+   ],
+   "margin": 0.0509,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 758602.9793895,
+   "end_index": 17685,
+   "scores": [
+    0.0268,
+    0.118,
+    0.0499,
+    0.0359
+   ],
+   "margin": 0.0681,
+   "selected": 1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "test_trial",
+   "trial": 5,
+   "target": 1,
+   "picked": 1,
+   "latency_s": 2.518060000031255
+  },
+  {
+   "kind": "cue",
+   "frame": 1711,
+   "target": -1,
+   "freq": null,
+   "t_swap": 758602.9943392
+  },
+  {
+   "kind": "select",
+   "frame": 1711,
+   "target": 1,
+   "freq": 8.5,
+   "t_swap": 758602.9943392
+  },
+  {
+   "kind": "decode",
+   "t": 758603.2252934,
+   "end_index": 17835,
+   "scores": [
+    0.0335,
+    0.0886,
+    0.0625,
+    0.0562
+   ],
+   "margin": 0.0261,
+   "selected": 1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 758603.6256603,
+   "end_index": 17970,
+   "scores": [
+    0.024,
+    0.1375,
+    0.0531,
+    0.0688
+   ],
+   "margin": 0.0687,
+   "selected": 1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 758603.8483767,
+   "end_index": 18120,
+   "scores": [
+    0.0387,
+    0.1301,
+    0.0644,
+    0.0567
+   ],
+   "margin": 0.0657,
+   "selected": 1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "select",
+   "frame": 1776,
+   "target": -1,
+   "freq": null,
+   "t_swap": 758604.0774895
+  },
+  {
+   "kind": "cue",
+   "frame": 1776,
+   "target": 2,
+   "freq": 12.0,
+   "trial": 6,
+   "t_swap": 758604.0774895
+  },
+  {
+   "kind": "decode",
+   "t": 758605.1829571,
+   "end_index": 18795,
+   "scores": [
+    0.1277,
+    0.1143,
+    0.0615,
+    0.123
+   ],
+   "margin": 0.0047,
+   "selected": -1,
+   "window_s": 1.092
+  },
+  {
+   "kind": "decode",
+   "t": 758605.5796212,
+   "end_index": 18975,
+   "scores": [
+    0.101,
+    0.0862,
+    0.1019,
+    0.0678
+   ],
+   "margin": 0.001,
+   "selected": -1,
+   "window_s": 1.46
+  },
+  {
+   "kind": "decode",
+   "t": 758605.918915,
+   "end_index": 19140,
+   "scores": [
+    0.0485,
+    0.0773,
+    0.1123,
+    0.0438
+   ],
+   "margin": 0.0349,
+   "selected": -1,
+   "window_s": 1.798
+  },
+  {
+   "kind": "decode",
+   "t": 758606.2728394,
+   "end_index": 19320,
+   "scores": [
+    0.0807,
+    0.0696,
+    0.1581,
+    0.0381
+   ],
+   "margin": 0.0774,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 758606.5722525,
+   "end_index": 19470,
+   "scores": [
+    0.0775,
+    0.0719,
+    0.1566,
+    0.0446
+   ],
+   "margin": 0.0791,
+   "selected": 2,
+   "window_s": 2.001
+  },
+  {
+   "kind": "test_trial",
+   "trial": 6,
+   "target": 2,
+   "picked": 2,
+   "latency_s": 2.4948423999594525
+  },
+  {
+   "kind": "cue",
+   "frame": 1927,
+   "target": -1,
+   "freq": null,
+   "t_swap": 758606.5938642
+  },
+  {
+   "kind": "select",
+   "frame": 1927,
+   "target": 2,
+   "freq": 12.0,
+   "t_swap": 758606.5938642
+  },
+  {
+   "kind": "decode",
+   "t": 758606.9182698,
+   "end_index": 19635,
+   "scores": [
+    0.0767,
+    0.0712,
+    0.2821,
+    0.0709
+   ],
+   "margin": 0.2053,
+   "selected": 2,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 758607.2301257,
+   "end_index": 19785,
+   "scores": [
+    0.0852,
+    0.0828,
+    0.2366,
+    0.0831
+   ],
+   "margin": 0.1513,
+   "selected": 2,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 758607.5276513,
+   "end_index": 19935,
+   "scores": [
+    0.0652,
+    0.0676,
+    0.1696,
+    0.0627
+   ],
+   "margin": 0.102,
+   "selected": 2,
+   "window_s": 2.001
+  },
+  {
+   "kind": "select",
+   "frame": 1990,
+   "target": -1,
+   "freq": null,
+   "t_swap": 758607.6436769
+  },
+  {
+   "kind": "cue",
+   "frame": 1990,
+   "target": 3,
+   "freq": 14.0,
+   "trial": 7,
+   "t_swap": 758607.6436769
+  },
+  {
+   "kind": "decode",
+   "t": 758608.8684302,
+   "end_index": 20580,
+   "scores": [
+    0.1333,
+    0.0744,
+    0.0818,
+    0.1215
+   ],
+   "margin": 0.0118,
+   "selected": -1,
+   "window_s": 1.186
+  },
+  {
+   "kind": "decode",
+   "t": 758609.2266966,
+   "end_index": 20730,
+   "scores": [
+    0.1027,
+    0.067,
+    0.094,
+    0.159
+   ],
+   "margin": 0.0563,
+   "selected": -1,
+   "window_s": 1.493
+  },
+  {
+   "kind": "decode",
+   "t": 758609.4664735,
+   "end_index": 20880,
+   "scores": [
+    0.0901,
+    0.0386,
+    0.0777,
+    0.0927
+   ],
+   "margin": 0.0026,
+   "selected": -1,
+   "window_s": 1.8
+  },
+  {
+   "kind": "decode",
+   "t": 758609.8759513,
+   "end_index": 21075,
+   "scores": [
+    0.0577,
+    0.0486,
+    0.0806,
+    0.1305
+   ],
+   "margin": 0.0499,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 758610.1761068,
+   "end_index": 21225,
+   "scores": [
+    0.0529,
+    0.0365,
+    0.078,
+    0.1529
+   ],
+   "margin": 0.0749,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 758610.5400088,
+   "end_index": 21405,
+   "scores": [
+    0.0335,
+    0.025,
+    0.0884,
+    0.1833
+   ],
+   "margin": 0.0949,
+   "selected": 3,
+   "window_s": 2.001
+  },
+  {
+   "kind": "test_trial",
+   "trial": 7,
+   "target": 3,
+   "picked": 3,
+   "latency_s": 2.8963979000691324
+  },
+  {
+   "kind": "cue",
+   "frame": 2165,
+   "target": -1,
+   "freq": null,
+   "t_swap": 758610.560107
+  },
+  {
+   "kind": "select",
+   "frame": 2165,
+   "target": 3,
+   "freq": 14.0,
+   "t_swap": 758610.560107
+  },
+  {
+   "kind": "decode",
+   "t": 758610.836265,
+   "end_index": 21540,
+   "scores": [
+    0.0345,
+    0.0313,
+    0.0508,
+    0.293
+   ],
+   "margin": 0.2421,
+   "selected": 3,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 758611.1533936,
+   "end_index": 21690,
+   "scores": [
+    0.0404,
+    0.0527,
+    0.0579,
+    0.2144
+   ],
+   "margin": 0.1565,
+   "selected": 3,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 758611.4374591,
+   "end_index": 21840,
+   "scores": [
+    0.0411,
+    0.047,
+    0.0688,
+    0.1255
+   ],
+   "margin": 0.0567,
+   "selected": 3,
+   "window_s": 2.001
+  },
+  {
+   "kind": "select",
+   "frame": 2225,
+   "target": -1,
+   "freq": null,
+   "t_swap": 758611.5598115
+  },
+  {
+   "kind": "cue",
+   "frame": 2225,
+   "target": 2,
+   "freq": 12.0,
+   "trial": 8,
+   "t_swap": 758611.5598115
+  },
+  {
+   "kind": "decode",
+   "t": 758612.8075648,
+   "end_index": 22515,
+   "scores": [
+    0.0567,
+    0.0983,
+    0.099,
+    0.0775
+   ],
+   "margin": 0.0006,
+   "selected": -1,
+   "window_s": 1.331
+  },
+  {
+   "kind": "decode",
+   "t": 758613.1666531,
+   "end_index": 22695,
+   "scores": [
+    0.0399,
+    0.0616,
+    0.1314,
+    0.0645
+   ],
+   "margin": 0.0669,
+   "selected": -1,
+   "window_s": 1.7
+  },
+  {
+   "kind": "decode",
+   "t": 758613.5698269,
+   "end_index": 22875,
+   "scores": [
+    0.0296,
+    0.063,
+    0.1971,
+    0.0479
+   ],
+   "margin": 0.1341,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 758613.9829952,
+   "end_index": 23070,
+   "scores": [
+    0.0431,
+    0.0525,
+    0.2974,
+    0.0432
+   ],
+   "margin": 0.2448,
+   "selected": 2,
+   "window_s": 2.001
+  },
+  {
+   "kind": "test_trial",
+   "trial": 8,
+   "target": 2,
+   "picked": 2,
+   "latency_s": 2.4232679000124335
+  },
+  {
+   "kind": "cue",
+   "frame": 2372,
+   "target": -1,
+   "freq": null,
+   "t_swap": 758614.0094873
+  },
+  {
+   "kind": "select",
+   "frame": 2372,
+   "target": 2,
+   "freq": 12.0,
+   "t_swap": 758614.0094873
+  },
+  {
+   "kind": "decode",
+   "t": 758614.2668537,
+   "end_index": 23220,
+   "scores": [
+    0.0583,
+    0.0673,
+    0.2482,
+    0.0505
+   ],
+   "margin": 0.1809,
+   "selected": 2,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 758614.7014231,
+   "end_index": 23415,
+   "scores": [
+    0.0354,
+    0.0588,
+    0.1551,
+    0.0385
+   ],
+   "margin": 0.0963,
+   "selected": 2,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 758615.0056178,
+   "end_index": 23565,
+   "scores": [
+    0.0747,
+    0.0821,
+    0.1391,
+    0.0509
+   ],
+   "margin": 0.057,
+   "selected": 2,
+   "window_s": 2.001
+  },
+  {
+   "kind": "select",
+   "frame": 2433,
+   "target": -1,
+   "freq": null,
+   "t_swap": 758615.0259575
+  },
+  {
+   "kind": "cue",
+   "frame": 2433,
+   "target": 2,
+   "freq": 12.0,
+   "trial": 9,
+   "t_swap": 758615.0259575
+  },
+  {
+   "kind": "decode",
+   "t": 758616.3035237,
+   "end_index": 24210,
+   "scores": [
+    0.0837,
+    0.0697,
+    0.1213,
+    0.0623
+   ],
+   "margin": 0.0376,
+   "selected": -1,
+   "window_s": 1.276
+  },
+  {
+   "kind": "decode",
+   "t": 758616.6884074,
+   "end_index": 24390,
+   "scores": [
+    0.0635,
+    0.0634,
+    0.0789,
+    0.0418
+   ],
+   "margin": 0.0154,
+   "selected": -1,
+   "window_s": 1.645
+  },
+  {
+   "kind": "decode",
+   "t": 758616.9952191,
+   "end_index": 24540,
+   "scores": [
+    0.053,
+    0.0641,
+    0.1259,
+    0.0415
+   ],
+   "margin": 0.0618,
+   "selected": -1,
+   "window_s": 1.952
+  },
+  {
+   "kind": "decode",
+   "t": 758617.3269378,
+   "end_index": 24705,
+   "scores": [
+    0.0489,
+    0.0516,
+    0.1565,
+    0.0372
+   ],
+   "margin": 0.1049,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 758617.6349083,
+   "end_index": 24855,
+   "scores": [
+    0.0361,
+    0.0542,
+    0.1537,
+    0.0332
+   ],
+   "margin": 0.0994,
+   "selected": 2,
+   "window_s": 2.001
+  },
+  {
+   "kind": "test_trial",
+   "trial": 9,
+   "target": 2,
+   "picked": 2,
+   "latency_s": 2.608997800038196
+  },
+  {
+   "kind": "cue",
+   "frame": 2591,
+   "target": -1,
+   "freq": null,
+   "t_swap": 758617.6589505
+  },
+  {
+   "kind": "select",
+   "frame": 2591,
+   "target": 2,
+   "freq": 12.0,
+   "t_swap": 758617.6589505
+  },
+  {
+   "kind": "decode",
+   "t": 758618.0056952,
+   "end_index": 25035,
+   "scores": [
+    0.0382,
+    0.0569,
+    0.2,
+    0.0434
+   ],
+   "margin": 0.1432,
+   "selected": 2,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 758618.3057565,
+   "end_index": 25185,
+   "scores": [
+    0.0432,
+    0.045,
+    0.1761,
+    0.0582
+   ],
+   "margin": 0.1179,
+   "selected": 2,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 758618.6342604,
+   "end_index": 25350,
+   "scores": [
+    0.0343,
+    0.0367,
+    0.2368,
+    0.0832
+   ],
+   "margin": 0.1536,
+   "selected": 2,
+   "window_s": 2.001
+  },
+  {
+   "kind": "select",
+   "frame": 2657,
+   "target": -1,
+   "freq": null,
+   "t_swap": 758618.758782
+  },
+  {
+   "kind": "cue",
+   "frame": 2657,
+   "target": 3,
+   "freq": 14.0,
+   "trial": 10,
+   "t_swap": 758618.758782
+  },
+  {
+   "kind": "decode",
+   "t": 758620.0095234,
+   "end_index": 26025,
+   "scores": [
+    0.0813,
+    0.1071,
+    0.083,
+    0.095
+   ],
+   "margin": 0.0122,
+   "selected": -1,
+   "window_s": 1.274
+  },
+  {
+   "kind": "decode",
+   "t": 758620.473403,
+   "end_index": 26175,
+   "scores": [
+    0.0579,
+    0.0668,
+    0.0602,
+    0.1095
+   ],
+   "margin": 0.0426,
+   "selected": -1,
+   "window_s": 1.581
+  },
+  {
+   "kind": "decode",
+   "t": 758620.6248137,
+   "end_index": 26325,
+   "scores": [
+    0.0591,
+    0.0548,
+    0.0681,
+    0.0834
+   ],
+   "margin": 0.0153,
+   "selected": -1,
+   "window_s": 1.888
+  },
+  {
+   "kind": "decode",
+   "t": 758620.9552495,
+   "end_index": 26475,
+   "scores": [
+    0.0612,
+    0.0405,
+    0.0607,
+    0.1085
+   ],
+   "margin": 0.0473,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 758621.3125015,
+   "end_index": 26640,
+   "scores": [
+    0.055,
+    0.048,
+    0.0767,
+    0.1653
+   ],
+   "margin": 0.0886,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 758621.6633883,
+   "end_index": 26820,
+   "scores": [
+    0.0583,
+    0.0515,
+    0.0473,
+    0.131
+   ],
+   "margin": 0.0727,
+   "selected": 3,
+   "window_s": 2.001
+  },
+  {
+   "kind": "test_trial",
+   "trial": 10,
+   "target": 3,
+   "picked": 3,
+   "latency_s": 2.9046800999203697
+  },
+  {
+   "kind": "cue",
+   "frame": 2833,
+   "target": -1,
+   "freq": null,
+   "t_swap": 758621.6917717
+  },
+  {
+   "kind": "select",
+   "frame": 2833,
+   "target": 3,
+   "freq": 14.0,
+   "t_swap": 758621.6917717
+  },
+  {
+   "kind": "decode",
+   "t": 758622.0072812,
+   "end_index": 26955,
+   "scores": [
+    0.0483,
+    0.0361,
+    0.0567,
+    0.1257
+   ],
+   "margin": 0.069,
+   "selected": 3,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 758622.2532826,
+   "end_index": 27120,
+   "scores": [
+    0.0893,
+    0.0671,
+    0.051,
+    0.1337
+   ],
+   "margin": 0.0443,
+   "selected": 3,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 758622.6536946,
+   "end_index": 27255,
+   "scores": [
+    0.0615,
+    0.0615,
+    0.0427,
+    0.1403
+   ],
+   "margin": 0.0788,
+   "selected": 3,
+   "window_s": 2.001
+  },
+  {
+   "kind": "select",
+   "frame": 2901,
+   "target": -1,
+   "freq": null,
+   "t_swap": 758622.824893
+  },
+  {
+   "kind": "cue",
+   "frame": 2901,
+   "target": 1,
+   "freq": 8.5,
+   "trial": 11,
+   "t_swap": 758622.824893
+  },
+  {
+   "kind": "decode",
+   "t": 758624.2565886,
+   "end_index": 28080,
+   "scores": [
+    0.1222,
+    0.1742,
+    0.0842,
+    0.0661
+   ],
+   "margin": 0.052,
+   "selected": -1,
+   "window_s": 1.395
+  },
+  {
+   "kind": "decode",
+   "t": 758624.6735504,
+   "end_index": 28260,
+   "scores": [
+    0.0523,
+    0.1144,
+    0.0495,
+    0.0613
+   ],
+   "margin": 0.0531,
+   "selected": -1,
+   "window_s": 1.763
+  },
+  {
+   "kind": "decode",
+   "t": 758624.9206313,
+   "end_index": 28440,
+   "scores": [
+    0.0554,
+    0.1129,
+    0.0252,
+    0.0357
+   ],
+   "margin": 0.0576,
+   "selected": 1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "test_trial",
+   "trial": 11,
+   "target": 1,
+   "picked": 1,
+   "latency_s": 2.09580840007402
+  },
+  {
+   "kind": "cue",
+   "frame": 3028,
+   "target": -1,
+   "freq": null,
+   "t_swap": 758624.9413794
+  },
+  {
+   "kind": "select",
+   "frame": 3028,
+   "target": 1,
+   "freq": 8.5,
+   "t_swap": 758624.9413794
+  },
+  {
+   "kind": "decode",
+   "t": 758625.3268653,
+   "end_index": 28575,
+   "scores": [
+    0.0526,
+    0.1229,
+    0.0265,
+    0.0368
+   ],
+   "margin": 0.0704,
+   "selected": 1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 758625.5741792,
+   "end_index": 28740,
+   "scores": [
+    0.0455,
+    0.1735,
+    0.0256,
+    0.0508
+   ],
+   "margin": 0.1226,
+   "selected": 1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 758625.9778879,
+   "end_index": 28905,
+   "scores": [
+    0.045,
+    0.0837,
+    0.0267,
+    0.0513
+   ],
+   "margin": 0.0324,
+   "selected": 1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "select",
+   "frame": 3091,
+   "target": -1,
+   "freq": null,
+   "t_swap": 758625.9913291
+  },
+  {
+   "kind": "cue",
+   "frame": 3091,
+   "target": 0,
+   "freq": 6.5,
+   "trial": 12,
+   "t_swap": 758625.9913291
+  },
+  {
+   "kind": "decode",
+   "t": 758627.0789304,
+   "end_index": 29490,
+   "scores": [
+    0.0727,
+    0.1643,
+    0.1467,
+    0.0678
+   ],
+   "margin": 0.0176,
+   "selected": -1,
+   "window_s": 1.147
+  },
+  {
+   "kind": "decode",
+   "t": 758627.4333034,
+   "end_index": 29640,
+   "scores": [
+    0.0753,
+    0.1261,
+    0.1362,
+    0.0487
+   ],
+   "margin": 0.0101,
+   "selected": -1,
+   "window_s": 1.454
+  },
+  {
+   "kind": "decode",
+   "t": 758627.7640246,
+   "end_index": 29775,
+   "scores": [
+    0.0399,
+    0.112,
+    0.1061,
+    0.035
+   ],
+   "margin": 0.0059,
+   "selected": -1,
+   "window_s": 1.731
+  },
+  {
+   "kind": "decode",
+   "t": 758628.0955337,
+   "end_index": 29955,
+   "scores": [
+    0.0786,
+    0.089,
+    0.0785,
+    0.0297
+   ],
+   "margin": 0.0104,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 758628.4429263,
+   "end_index": 30135,
+   "scores": [
+    0.0944,
+    0.0749,
+    0.0816,
+    0.0318
+   ],
+   "margin": 0.0128,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 758628.7602051,
+   "end_index": 30285,
+   "scores": [
+    0.0952,
+    0.0357,
+    0.0843,
+    0.0519
+   ],
+   "margin": 0.0108,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 758629.1046272,
+   "end_index": 30450,
+   "scores": [
+    0.1436,
+    0.0341,
+    0.0802,
+    0.0294
+   ],
+   "margin": 0.0634,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 758629.4869529,
+   "end_index": 30660,
+   "scores": [
+    0.17,
+    0.0459,
+    0.0413,
+    0.0423
+   ],
+   "margin": 0.1241,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 758629.8026435,
+   "end_index": 30810,
+   "scores": [
+    0.1301,
+    0.0505,
+    0.0444,
+    0.0264
+   ],
+   "margin": 0.0796,
+   "selected": 0,
+   "window_s": 2.001
+  },
+  {
+   "kind": "test_trial",
+   "trial": 12,
+   "target": 0,
+   "picked": 0,
+   "latency_s": 3.8113818999845535
+  },
+  {
+   "kind": "cue",
+   "frame": 3321,
+   "target": -1,
+   "freq": null,
+   "t_swap": 758629.8239639
+  },
+  {
+   "kind": "select",
+   "frame": 3321,
+   "target": 0,
+   "freq": 6.5,
+   "t_swap": 758629.8239639
+  },
+  {
+   "kind": "decode",
+   "t": 758630.1392179,
+   "end_index": 30975,
+   "scores": [
+    0.1794,
+    0.0584,
+    0.0663,
+    0.0413
+   ],
+   "margin": 0.1131,
+   "selected": 0,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 758630.4387022,
+   "end_index": 31110,
+   "scores": [
+    0.1431,
+    0.0454,
+    0.0682,
+    0.0507
+   ],
+   "margin": 0.0749,
+   "selected": 0,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 758630.7814745,
+   "end_index": 31275,
+   "scores": [
+    0.141,
+    0.0482,
+    0.0532,
+    0.0733
+   ],
+   "margin": 0.0676,
+   "selected": 0,
+   "window_s": 2.001
+  },
+  {
+   "kind": "select",
+   "frame": 3386,
+   "target": -1,
+   "freq": null,
+   "t_swap": 758630.907123
+  },
+  {
+   "kind": "cue",
+   "frame": 3386,
+   "target": 1,
+   "freq": 8.5,
+   "trial": 13,
+   "t_swap": 758630.907123
+  },
+  {
+   "kind": "decode",
+   "t": 758632.1594024,
+   "end_index": 31950,
+   "scores": [
+    0.0516,
+    0.0826,
+    0.0957,
+    0.1095
+   ],
+   "margin": 0.0138,
+   "selected": -1,
+   "window_s": 1.206
+  },
+  {
+   "kind": "decode",
+   "t": 758632.6131233,
+   "end_index": 32085,
+   "scores": [
+    0.0653,
+    0.0931,
+    0.0662,
+    0.0801
+   ],
+   "margin": 0.013,
+   "selected": -1,
+   "window_s": 1.483
+  },
+  {
+   "kind": "decode",
+   "t": 758632.8555969,
+   "end_index": 32295,
+   "scores": [
+    0.0538,
+    0.0718,
+    0.0429,
+    0.0467
+   ],
+   "margin": 0.018,
+   "selected": -1,
+   "window_s": 1.913
+  },
+  {
+   "kind": "decode",
+   "t": 758633.2474744,
+   "end_index": 32445,
+   "scores": [
+    0.0443,
+    0.0983,
+    0.0519,
+    0.0629
+   ],
+   "margin": 0.0354,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 758633.4786547,
+   "end_index": 32595,
+   "scores": [
+    0.0457,
+    0.16,
+    0.052,
+    0.0563
+   ],
+   "margin": 0.1037,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 758633.9083745,
+   "end_index": 32760,
+   "scores": [
+    0.067,
+    0.1069,
+    0.0543,
+    0.0474
+   ],
+   "margin": 0.04,
+   "selected": 1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "test_trial",
+   "trial": 13,
+   "target": 1,
+   "picked": 1,
+   "latency_s": 3.00129799998831
+  },
+  {
+   "kind": "cue",
+   "frame": 3567,
+   "target": -1,
+   "freq": null,
+   "t_swap": 758633.9233811
+  },
+  {
+   "kind": "select",
+   "frame": 3567,
+   "target": 1,
+   "freq": 8.5,
+   "t_swap": 758633.9233811
+  },
+  {
+   "kind": "decode",
+   "t": 758634.1321,
+   "end_index": 32910,
+   "scores": [
+    0.0711,
+    0.1377,
+    0.0492,
+    0.0557
+   ],
+   "margin": 0.0665,
+   "selected": 1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 758634.5354582,
+   "end_index": 33090,
+   "scores": [
+    0.0399,
+    0.1658,
+    0.0553,
+    0.0493
+   ],
+   "margin": 0.1105,
+   "selected": 1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 758634.7895775,
+   "end_index": 33240,
+   "scores": [
+    0.0431,
+    0.1612,
+    0.062,
+    0.0716
+   ],
+   "margin": 0.0896,
+   "selected": 1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "select",
+   "frame": 3633,
+   "target": -1,
+   "freq": null,
+   "t_swap": 758635.023231
+  },
+  {
+   "kind": "cue",
+   "frame": 3633,
+   "target": 3,
+   "freq": 14.0,
+   "trial": 14,
+   "t_swap": 758635.023231
+  },
+  {
+   "kind": "decode",
+   "t": 758636.1121731,
+   "end_index": 33885,
+   "scores": [
+    0.0976,
+    0.109,
+    0.0939,
+    0.1051
+   ],
+   "margin": 0.0039,
+   "selected": -1,
+   "window_s": 1.071
+  },
+  {
+   "kind": "decode",
+   "t": 758636.5327927,
+   "end_index": 34035,
+   "scores": [
+    0.0872,
+    0.0736,
+    0.0848,
+    0.0851
+   ],
+   "margin": 0.0021,
+   "selected": -1,
+   "window_s": 1.378
+  },
+  {
+   "kind": "decode",
+   "t": 758636.7651522,
+   "end_index": 34200,
+   "scores": [
+    0.063,
+    0.0645,
+    0.0541,
+    0.1227
+   ],
+   "margin": 0.0583,
+   "selected": -1,
+   "window_s": 1.716
+  },
+  {
+   "kind": "decode",
+   "t": 758637.1664621,
+   "end_index": 34350,
+   "scores": [
+    0.0535,
+    0.0389,
+    0.0526,
+    0.1449
+   ],
+   "margin": 0.0913,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 758637.422759,
+   "end_index": 34500,
+   "scores": [
+    0.0568,
+    0.0383,
+    0.0559,
+    0.1568
+   ],
+   "margin": 0.1,
+   "selected": 3,
+   "window_s": 2.001
+  },
+  {
+   "kind": "test_trial",
+   "trial": 14,
+   "target": 3,
+   "picked": 3,
+   "latency_s": 2.3996235999511555
+  },
+  {
+   "kind": "cue",
+   "frame": 3778,
+   "target": -1,
+   "freq": null,
+   "t_swap": 758637.4398821
+  },
+  {
+   "kind": "select",
+   "frame": 3778,
+   "target": 3,
+   "freq": 14.0,
+   "t_swap": 758637.4398821
+  },
+  {
+   "kind": "decode",
+   "t": 758637.8524994,
+   "end_index": 34680,
+   "scores": [
+    0.0418,
+    0.0492,
+    0.052,
+    0.2428
+   ],
+   "margin": 0.1908,
+   "selected": 3,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 758638.0169908,
+   "end_index": 34815,
+   "scores": [
+    0.0522,
+    0.0669,
+    0.048,
+    0.1916
+   ],
+   "margin": 0.1248,
+   "selected": 3,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 758638.3219019,
+   "end_index": 34965,
+   "scores": [
+    0.065,
+    0.0855,
+    0.0577,
+    0.2284
+   ],
+   "margin": 0.1429,
+   "selected": 3,
+   "window_s": 2.001
+  },
+  {
+   "kind": "select",
+   "frame": 3845,
+   "target": -1,
+   "freq": null,
+   "t_swap": 758638.5560447
+  },
+  {
+   "kind": "cue",
+   "frame": 3845,
+   "target": 3,
+   "freq": 14.0,
+   "trial": 15,
+   "t_swap": 758638.5560447
+  },
+  {
+   "kind": "decode",
+   "t": 758639.5426254,
+   "end_index": 35550,
+   "scores": [
+    0.0593,
+    0.0974,
+    0.0887,
+    0.0912
+   ],
+   "margin": 0.0061,
+   "selected": -1,
+   "window_s": 1.004
+  },
+  {
+   "kind": "decode",
+   "t": 758639.8357721,
+   "end_index": 35700,
+   "scores": [
+    0.0442,
+    0.0795,
+    0.0734,
+    0.0734
+   ],
+   "margin": 0.0061,
+   "selected": -1,
+   "window_s": 1.311
+  },
+  {
+   "kind": "decode",
+   "t": 758640.149758,
+   "end_index": 35850,
+   "scores": [
+    0.025,
+    0.0538,
+    0.0638,
+    0.068
+   ],
+   "margin": 0.0042,
+   "selected": -1,
+   "window_s": 1.618
+  },
+  {
+   "kind": "decode",
+   "t": 758640.4750958,
+   "end_index": 36015,
+   "scores": [
+    0.0179,
+    0.0383,
+    0.0566,
+    0.1519
+   ],
+   "margin": 0.0953,
+   "selected": -1,
+   "window_s": 1.956
+  },
+  {
+   "kind": "decode",
+   "t": 758640.8039437,
+   "end_index": 36165,
+   "scores": [
+    0.0397,
+    0.0575,
+    0.0509,
+    0.1385
+   ],
+   "margin": 0.081,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 758641.1117797,
+   "end_index": 36315,
+   "scores": [
+    0.0395,
+    0.0741,
+    0.0448,
+    0.1153
+   ],
+   "margin": 0.0412,
+   "selected": 3,
+   "window_s": 2.001
+  },
+  {
+   "kind": "test_trial",
+   "trial": 15,
+   "target": 3,
+   "picked": 3,
+   "latency_s": 2.555802099988796
+  },
+  {
+   "kind": "cue",
+   "frame": 4000,
+   "target": -1,
+   "freq": null,
+   "t_swap": 758641.1391832
+  },
+  {
+   "kind": "select",
+   "frame": 4000,
+   "target": 3,
+   "freq": 14.0,
+   "t_swap": 758641.1391832
+  },
+  {
+   "kind": "decode",
+   "t": 758641.3999063,
+   "end_index": 36450,
+   "scores": [
+    0.0341,
+    0.0745,
+    0.0469,
+    0.1688
+   ],
+   "margin": 0.0943,
+   "selected": 3,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 758641.6918607,
+   "end_index": 36600,
+   "scores": [
+    0.0486,
+    0.0796,
+    0.0595,
+    0.1196
+   ],
+   "margin": 0.0399,
+   "selected": 3,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 758642.0103888,
+   "end_index": 36735,
+   "scores": [
+    0.0386,
+    0.0817,
+    0.0569,
+    0.1253
+   ],
+   "margin": 0.0436,
+   "selected": 3,
+   "window_s": 2.001
+  },
+  {
+   "kind": "select",
+   "frame": 4065,
+   "target": -1,
+   "freq": null,
+   "t_swap": 758642.222195
+  },
+  {
+   "kind": "cue",
+   "frame": 4065,
+   "target": 2,
+   "freq": 12.0,
+   "trial": 16,
+   "t_swap": 758642.222195
+  },
+  {
+   "kind": "decode",
+   "t": 758643.6501375,
+   "end_index": 37560,
+   "scores": [
+    0.0607,
+    0.095,
+    0.0884,
+    0.0819
+   ],
+   "margin": 0.0066,
+   "selected": -1,
+   "window_s": 1.391
+  },
+  {
+   "kind": "decode",
+   "t": 758644.1916994,
+   "end_index": 37785,
+   "scores": [
+    0.0533,
+    0.0729,
+    0.1034,
+    0.0898
+   ],
+   "margin": 0.0136,
+   "selected": -1,
+   "window_s": 1.851
+  },
+  {
+   "kind": "decode",
+   "t": 758644.4382114,
+   "end_index": 37950,
+   "scores": [
+    0.0538,
+    0.0606,
+    0.1419,
+    0.1039
+   ],
+   "margin": 0.0379,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 758644.8150992,
+   "end_index": 38100,
+   "scores": [
+    0.0411,
+    0.0373,
+    0.2285,
+    0.0741
+   ],
+   "margin": 0.1543,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 758645.1095218,
+   "end_index": 38280,
+   "scores": [
+    0.0639,
+    0.0354,
+    0.171,
+    0.045
+   ],
+   "margin": 0.1071,
+   "selected": 2,
+   "window_s": 2.001
+  },
+  {
+   "kind": "test_trial",
+   "trial": 16,
+   "target": 2,
+   "picked": 2,
+   "latency_s": 2.8874180999118835
+  },
+  {
+   "kind": "cue",
+   "frame": 4240,
+   "target": -1,
+   "freq": null,
+   "t_swap": 758645.1385661
+  },
+  {
+   "kind": "select",
+   "frame": 4240,
+   "target": 2,
+   "freq": 12.0,
+   "t_swap": 758645.1385661
+  },
+  {
+   "kind": "decode",
+   "t": 758645.497006,
+   "end_index": 38460,
+   "scores": [
+    0.0737,
+    0.0344,
+    0.2002,
+    0.0423
+   ],
+   "margin": 0.1265,
+   "selected": 2,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 758645.836048,
+   "end_index": 38595,
+   "scores": [
+    0.0744,
+    0.0437,
+    0.1941,
+    0.0454
+   ],
+   "margin": 0.1197,
+   "selected": 2,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 758646.1808607,
+   "end_index": 38805,
+   "scores": [
+    0.0634,
+    0.0411,
+    0.1431,
+    0.0433
+   ],
+   "margin": 0.0797,
+   "selected": 2,
+   "window_s": 2.001
+  },
+  {
+   "kind": "select",
+   "frame": 4303,
+   "target": -1,
+   "freq": null,
+   "t_swap": 758646.1883484
+  },
+  {
+   "kind": "cue",
+   "frame": 4303,
+   "target": 3,
+   "freq": 14.0,
+   "trial": 17,
+   "t_swap": 758646.1883484
+  },
+  {
+   "kind": "decode",
+   "t": 758647.3440501,
+   "end_index": 39330,
+   "scores": [
+    0.0559,
+    0.0875,
+    0.1101,
+    0.1012
+   ],
+   "margin": 0.0089,
+   "selected": -1,
+   "window_s": 1.063
+  },
+  {
+   "kind": "decode",
+   "t": 758647.6039306,
+   "end_index": 39510,
+   "scores": [
+    0.0371,
+    0.0667,
+    0.0643,
+    0.1153
+   ],
+   "margin": 0.0486,
+   "selected": -1,
+   "window_s": 1.432
+  },
+  {
+   "kind": "decode",
+   "t": 758648.0229136,
+   "end_index": 39660,
+   "scores": [
+    0.0232,
+    0.0443,
+    0.0511,
+    0.121
+   ],
+   "margin": 0.0699,
+   "selected": -1,
+   "window_s": 1.739
+  },
+  {
+   "kind": "decode",
+   "t": 758648.2579124,
+   "end_index": 39795,
+   "scores": [
+    0.0378,
+    0.0392,
+    0.0505,
+    0.0967
+   ],
+   "margin": 0.0462,
+   "selected": 3,
+   "window_s": 2.001
+  },
+  {
+   "kind": "test_trial",
+   "trial": 17,
+   "target": 3,
+   "picked": 3,
+   "latency_s": 2.069621999980882
+  },
+  {
+   "kind": "cue",
+   "frame": 4429,
+   "target": -1,
+   "freq": null,
+   "t_swap": 758648.2880104
+  },
+  {
+   "kind": "select",
+   "frame": 4429,
+   "target": 3,
+   "freq": 14.0,
+   "t_swap": 758648.2880104
+  },
+  {
+   "kind": "decode",
+   "t": 758648.6653324,
+   "end_index": 39975,
+   "scores": [
+    0.0358,
+    0.0547,
+    0.0601,
+    0.1272
+   ],
+   "margin": 0.0671,
+   "selected": 3,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 758648.8992783,
+   "end_index": 40125,
+   "scores": [
+    0.0375,
+    0.0444,
+    0.0694,
+    0.1351
+   ],
+   "margin": 0.0656,
+   "selected": 3,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 758649.3347299,
+   "end_index": 40290,
+   "scores": [
+    0.0433,
+    0.0714,
+    0.0416,
+    0.2455
+   ],
+   "margin": 0.1741,
+   "selected": 3,
+   "window_s": 2.001
+  },
+  {
+   "kind": "select",
+   "frame": 4493,
+   "target": -1,
+   "freq": null,
+   "t_swap": 758649.3545334
+  },
+  {
+   "kind": "cue",
+   "frame": 4493,
+   "target": 0,
+   "freq": 6.5,
+   "trial": 18,
+   "t_swap": 758649.3545334
+  },
+  {
+   "kind": "decode",
+   "t": 758650.6810005,
+   "end_index": 40995,
+   "scores": [
+    0.0802,
+    0.0523,
+    0.0792,
+    0.0479
+   ],
+   "margin": 0.001,
+   "selected": -1,
+   "window_s": 1.329
+  },
+  {
+   "kind": "decode",
+   "t": 758651.1874036,
+   "end_index": 41205,
+   "scores": [
+    0.1124,
+    0.0575,
+    0.0534,
+    0.0507
+   ],
+   "margin": 0.0549,
+   "selected": -1,
+   "window_s": 1.759
+  },
+  {
+   "kind": "decode",
+   "t": 758651.5232526,
+   "end_index": 41400,
+   "scores": [
+    0.1285,
+    0.0483,
+    0.0504,
+    0.0431
+   ],
+   "margin": 0.0781,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 758651.9570196,
+   "end_index": 41610,
+   "scores": [
+    0.1041,
+    0.0366,
+    0.0315,
+    0.0396
+   ],
+   "margin": 0.0645,
+   "selected": 0,
+   "window_s": 2.001
+  },
+  {
+   "kind": "test_trial",
+   "trial": 18,
+   "target": 0,
+   "picked": 0,
+   "latency_s": 2.602545899921097
+  },
+  {
+   "kind": "cue",
+   "frame": 4650,
+   "target": -1,
+   "freq": null,
+   "t_swap": 758651.970833
+  },
+  {
+   "kind": "select",
+   "frame": 4650,
+   "target": 0,
+   "freq": 6.5,
+   "t_swap": 758651.970833
+  },
+  {
+   "kind": "decode",
+   "t": 758652.288111,
+   "end_index": 41790,
+   "scores": [
+    0.1295,
+    0.0352,
+    0.0394,
+    0.0351
+   ],
+   "margin": 0.0901,
+   "selected": 0,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 758652.6178122,
+   "end_index": 41940,
+   "scores": [
+    0.1076,
+    0.0392,
+    0.0376,
+    0.0548
+   ],
+   "margin": 0.0528,
+   "selected": 0,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 758652.9620386,
+   "end_index": 42120,
+   "scores": [
+    0.1552,
+    0.0594,
+    0.047,
+    0.0533
+   ],
+   "margin": 0.0958,
+   "selected": 0,
+   "window_s": 2.001
+  },
+  {
+   "kind": "select",
+   "frame": 4724,
+   "target": -1,
+   "freq": null,
+   "t_swap": 758653.2040146
+  },
+  {
+   "kind": "cue",
+   "frame": 4724,
+   "target": 2,
+   "freq": 12.0,
+   "trial": 19,
+   "t_swap": 758653.2040146
+  },
+  {
+   "kind": "decode",
+   "t": 758654.365144,
+   "end_index": 42765,
+   "scores": [
+    0.0845,
+    0.1107,
+    0.1804,
+    0.11
+   ],
+   "margin": 0.0697,
+   "selected": -1,
+   "window_s": 1.085
+  },
+  {
+   "kind": "decode",
+   "t": 758654.6138138,
+   "end_index": 42900,
+   "scores": [
+    0.0682,
+    0.0904,
+    0.1263,
+    0.1226
+   ],
+   "margin": 0.0037,
+   "selected": -1,
+   "window_s": 1.362
+  },
+  {
+   "kind": "decode",
+   "t": 758655.0628657,
+   "end_index": 43080,
+   "scores": [
+    0.0373,
+    0.0702,
+    0.1098,
+    0.1106
+   ],
+   "margin": 0.0007,
+   "selected": -1,
+   "window_s": 1.731
+  },
+  {
+   "kind": "decode",
+   "t": 758655.2329721,
+   "end_index": 43230,
+   "scores": [
+    0.0481,
+    0.0714,
+    0.1205,
+    0.0742
+   ],
+   "margin": 0.0464,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 758655.5713364,
+   "end_index": 43380,
+   "scores": [
+    0.0414,
+    0.068,
+    0.1995,
+    0.0429
+   ],
+   "margin": 0.1315,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 758655.9214157,
+   "end_index": 43515,
+   "scores": [
+    0.0369,
+    0.0827,
+    0.1451,
+    0.0423
+   ],
+   "margin": 0.0623,
+   "selected": 2,
+   "window_s": 2.001
+  },
+  {
+   "kind": "test_trial",
+   "trial": 19,
+   "target": 2,
+   "picked": 2,
+   "latency_s": 2.7174517000094056
+  },
+  {
+   "kind": "cue",
+   "frame": 4888,
+   "target": -1,
+   "freq": null,
+   "t_swap": 758655.9370009
+  },
+  {
+   "kind": "select",
+   "frame": 4888,
+   "target": 2,
+   "freq": 12.0,
+   "t_swap": 758655.9370009
+  },
+  {
+   "kind": "decode",
+   "t": 758656.1584165,
+   "end_index": 43665,
+   "scores": [
+    0.0311,
+    0.0503,
+    0.2191,
+    0.0284
+   ],
+   "margin": 0.1688,
+   "selected": 2,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 758656.6214569,
+   "end_index": 43905,
+   "scores": [
+    0.0408,
+    0.044,
+    0.2284,
+    0.0536
+   ],
+   "margin": 0.1748,
+   "selected": 2,
+   "window_s": 2.001
+  },
+  {
+   "kind": "test_done",
+   "trials": 20,
+   "accuracy": 1.0,
+   "decided": 1.0,
+   "wrong": 0.0,
+   "precision": 1.0,
+   "latency_s": 2.8275193149980624,
+   "latency_median_s": 2.663224750023801,
+   "itr": 31.35189926534982
+  },
+  {
+   "kind": "decode",
+   "t": 758656.967204,
+   "end_index": 44070,
+   "scores": [
+    0.0652,
+    0.052,
+    0.1473,
+    0.0363
+   ],
+   "margin": 0.0821,
+   "selected": 2,
+   "window_s": 2.001
+  },
+  {
+   "kind": "aborted",
+   "frame": 5070,
+   "drops": 0
+  },
+  {
+   "kind": "decode",
+   "t": 758658.9795932,
+   "end_index": 44925,
+   "scores": [
+    0.0579,
+    0.0417,
+    0.0618,
+    0.0495
+   ],
+   "margin": 0.004,
+   "selected": 2,
+   "window_s": 2.001
+  }
+ ]
+}

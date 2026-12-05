@@ -1,0 +1,1429 @@
+{
+ "meta": {
+  "source": "speller",
+  "kind": "free",
+  "link": "BLE EA:44:D8:93:0F:13",
+  "note": "",
+  "stim": {
+   "targets": [
+    {
+     "freq": 6.5,
+     "phase": 0.0,
+     "x": 0.3333333333333333,
+     "y": 0.3333333333333333,
+     "size": 0.25
+    },
+    {
+     "freq": 8.5,
+     "phase": 0.0,
+     "x": 0.6666666666666666,
+     "y": 0.3333333333333333,
+     "size": 0.25
+    },
+    {
+     "freq": 12.0,
+     "phase": 0.0,
+     "x": 0.3333333333333333,
+     "y": 0.6666666666666666,
+     "size": 0.25
+    },
+    {
+     "freq": 14.0,
+     "phase": 0.0,
+     "x": 0.6666666666666666,
+     "y": 0.6666666666666666,
+     "size": 0.25
+    }
+   ],
+   "cue_s": 1.0,
+   "stim_s": 4.0,
+   "rest_s": 1.5,
+   "lead_in_s": 2.0,
+   "trials_per_target": 5,
+   "seed": null,
+   "screen": 0,
+   "patch_corner": "bottom-left",
+   "patch_px": 60,
+   "onset_marker_frames": 3,
+   "layout": "corners",
+   "waveform": "sine",
+   "gamma": 1.0,
+   "idle_level": 0.5,
+   "windowed": false
+  },
+  "pd_levels": null,
+  "decoder": {
+   "method": "fbcca",
+   "window_s": 2.0,
+   "min_window_s": 1.0,
+   "margin": 0.02,
+   "stable": 3,
+   "step_s": 0.25
+  },
+  "speller": {
+   "dwell_s": 1.0,
+   "pause_s": 1.0,
+   "phrase": "",
+   "hints": false
+  },
+  "started": "20261201-123825",
+  "channels": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "gain_codes": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "fs": 488.28125,
+  "status_at_start": {
+   "fw_version": 1,
+   "flags": 43,
+   "osr_code": 6,
+   "battery_mv": 3725,
+   "adc_id": 10241,
+   "clkin_khz": 8000,
+   "sample_count": 9,
+   "dropped": 0,
+   "crc_errors": 0,
+   "ch_mask": 31,
+   "error": 0,
+   "gain": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "mux": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "status": {
+   "fw_version": 1,
+   "flags": 43,
+   "osr_code": 6,
+   "battery_mv": 3721,
+   "adc_id": 10241,
+   "clkin_khz": 8000,
+   "sample_count": 27072,
+   "dropped": 0,
+   "crc_errors": 0,
+   "ch_mask": 31,
+   "error": 0,
+   "gain": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "mux": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "ina_gain": 501.0,
+  "pd_channel": 4,
+  "eeg_channels": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "samples": 27210,
+  "seconds": 55.72608
+ },
+ "events": [
+  {
+   "kind": "refresh",
+   "hz": 60.00065886105643,
+   "measured_hz": 59.99180334314021,
+   "nominal_hz": 60.00065886105643,
+   "vsync_ok": true,
+   "order": [],
+   "waveform": "sine",
+   "uneven": [],
+   "targets": [
+    {
+     "freq": 6.5,
+     "phase": 0.0,
+     "x": 0.3333333333333333,
+     "y": 0.3333333333333333,
+     "size": 0.25
+    },
+    {
+     "freq": 8.5,
+     "phase": 0.0,
+     "x": 0.6666666666666666,
+     "y": 0.3333333333333333,
+     "size": 0.25
+    },
+    {
+     "freq": 12.0,
+     "phase": 0.0,
+     "x": 0.3333333333333333,
+     "y": 0.6666666666666666,
+     "size": 0.25
+    },
+    {
+     "freq": 14.0,
+     "phase": 0.0,
+     "x": 0.6666666666666666,
+     "y": 0.6666666666666666,
+     "size": 0.25
+    }
+   ],
+   "mode": "live"
+  },
+  {
+   "kind": "lead_start",
+   "frame": 0,
+   "trial": -1,
+   "target": -1,
+   "t_swap": 1674309.4314554
+  },
+  {
+   "kind": "free_start",
+   "frame": 120,
+   "trial": -1,
+   "target": -1,
+   "t_swap": 1674311.4304774
+  },
+  {
+   "kind": "decode",
+   "t": 1674312.8344699,
+   "end_index": 5625,
+   "scores": [
+    0.0695,
+    0.0911,
+    0.0721,
+    0.0844
+   ],
+   "margin": 0.0067,
+   "selected": -1,
+   "window_s": 1.391
+  },
+  {
+   "kind": "decode",
+   "t": 1674313.1805657,
+   "end_index": 5760,
+   "scores": [
+    0.0368,
+    0.0819,
+    0.0635,
+    0.0573
+   ],
+   "margin": 0.0184,
+   "selected": -1,
+   "window_s": 1.667
+  },
+  {
+   "kind": "decode",
+   "t": 1674313.6868748,
+   "end_index": 6030,
+   "scores": [
+    0.0235,
+    0.062,
+    0.0607,
+    0.0483
+   ],
+   "margin": 0.0013,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 1674313.996466,
+   "end_index": 6180,
+   "scores": [
+    0.0285,
+    0.067,
+    0.0575,
+    0.0424
+   ],
+   "margin": 0.0095,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 1674314.6602832,
+   "end_index": 6330,
+   "scores": [
+    0.0362,
+    0.0619,
+    0.062,
+    0.0446
+   ],
+   "margin": 0.0001,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 1674315.0461184,
+   "end_index": 6705,
+   "scores": [
+    0.0262,
+    0.0685,
+    0.0873,
+    0.0569
+   ],
+   "margin": 0.0188,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 1674315.3775951,
+   "end_index": 6855,
+   "scores": [
+    0.0391,
+    0.067,
+    0.0599,
+    0.0516
+   ],
+   "margin": 0.007,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 1674315.8287844,
+   "end_index": 7080,
+   "scores": [
+    0.0407,
+    0.0608,
+    0.0609,
+    0.0407
+   ],
+   "margin": 0.0001,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 1674316.7081461,
+   "end_index": 7500,
+   "scores": [
+    0.0622,
+    0.1521,
+    0.0601,
+    0.0532
+   ],
+   "margin": 0.0899,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 1674317.0048207,
+   "end_index": 7635,
+   "scores": [
+    0.037,
+    0.1386,
+    0.084,
+    0.0587
+   ],
+   "margin": 0.0546,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 1674317.4530544,
+   "end_index": 7875,
+   "scores": [
+    0.0353,
+    0.1332,
+    0.0767,
+    0.0771
+   ],
+   "margin": 0.0562,
+   "selected": 1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 1674318.3898949,
+   "end_index": 8310,
+   "scores": [
+    0.0722,
+    0.1179,
+    0.099,
+    0.0976
+   ],
+   "margin": 0.0189,
+   "selected": 1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 1674318.7073765,
+   "end_index": 8445,
+   "scores": [
+    0.0481,
+    0.1272,
+    0.0897,
+    0.0956
+   ],
+   "margin": 0.0316,
+   "selected": 1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 1674318.9590408,
+   "end_index": 8610,
+   "scores": [
+    0.0565,
+    0.1299,
+    0.0559,
+    0.0608
+   ],
+   "margin": 0.0691,
+   "selected": 1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "speller",
+   "t": 1674318.9593475,
+   "option": 1,
+   "label": "H I J K L M N",
+   "hint": -1,
+   "symbol": null,
+   "text": ""
+  },
+  {
+   "kind": "select",
+   "frame": 573,
+   "target": 1,
+   "freq": 8.5,
+   "t_swap": 1674318.9813763
+  },
+  {
+   "kind": "decode",
+   "t": 1674319.6853204,
+   "end_index": 8805,
+   "scores": [
+    0.0573,
+    0.1217,
+    0.0423,
+    0.052
+   ],
+   "margin": 0.0644,
+   "selected": 1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "select",
+   "frame": 639,
+   "target": -1,
+   "freq": null,
+   "t_swap": 1674320.0802389
+  },
+  {
+   "kind": "decode",
+   "t": 1674322.0437913,
+   "end_index": 10095,
+   "scores": [
+    0.0852,
+    0.0797,
+    0.0433,
+    0.0351
+   ],
+   "margin": 0.0055,
+   "selected": -1,
+   "window_s": 1.907
+  },
+  {
+   "kind": "decode",
+   "t": 1674322.614778,
+   "end_index": 10395,
+   "scores": [
+    0.1122,
+    0.0563,
+    0.0336,
+    0.0401
+   ],
+   "margin": 0.0559,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 1674322.9182863,
+   "end_index": 10545,
+   "scores": [
+    0.0979,
+    0.0398,
+    0.0371,
+    0.0944
+   ],
+   "margin": 0.0035,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 1674323.2848352,
+   "end_index": 10710,
+   "scores": [
+    0.0973,
+    0.0381,
+    0.0433,
+    0.0947
+   ],
+   "margin": 0.0026,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 1674324.0000472,
+   "end_index": 10860,
+   "scores": [
+    0.0944,
+    0.034,
+    0.0257,
+    0.0601
+   ],
+   "margin": 0.0343,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 1674324.5019217,
+   "end_index": 11310,
+   "scores": [
+    0.0841,
+    0.0572,
+    0.0465,
+    0.0665
+   ],
+   "margin": 0.0176,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 1674324.872146,
+   "end_index": 11460,
+   "scores": [
+    0.0874,
+    0.0592,
+    0.0487,
+    0.0329
+   ],
+   "margin": 0.0281,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 1674325.1771023,
+   "end_index": 11625,
+   "scores": [
+    0.0831,
+    0.06,
+    0.0607,
+    0.0326
+   ],
+   "margin": 0.0224,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 1674325.481066,
+   "end_index": 11775,
+   "scores": [
+    0.0843,
+    0.0458,
+    0.0713,
+    0.0436
+   ],
+   "margin": 0.013,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 1674326.2106572,
+   "end_index": 11955,
+   "scores": [
+    0.0817,
+    0.0383,
+    0.0627,
+    0.0465
+   ],
+   "margin": 0.019,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 1674326.6628376,
+   "end_index": 12360,
+   "scores": [
+    0.0934,
+    0.0428,
+    0.0555,
+    0.0464
+   ],
+   "margin": 0.0379,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 1674326.9562912,
+   "end_index": 12510,
+   "scores": [
+    0.1141,
+    0.0377,
+    0.0551,
+    0.0426
+   ],
+   "margin": 0.059,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 1674327.2621679,
+   "end_index": 12645,
+   "scores": [
+    0.1435,
+    0.044,
+    0.0502,
+    0.0484
+   ],
+   "margin": 0.0933,
+   "selected": 0,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 1674327.5569341,
+   "end_index": 12795,
+   "scores": [
+    0.1423,
+    0.0449,
+    0.0601,
+    0.0509
+   ],
+   "margin": 0.0822,
+   "selected": 0,
+   "window_s": 2.001
+  },
+  {
+   "kind": "speller",
+   "t": 1674327.5572489,
+   "option": 0,
+   "label": "H I J",
+   "hint": -1,
+   "symbol": null,
+   "text": ""
+  },
+  {
+   "kind": "select",
+   "frame": 1089,
+   "target": 0,
+   "freq": 6.5,
+   "t_swap": 1674327.5803592
+  },
+  {
+   "kind": "decode",
+   "t": 1674328.2954279,
+   "end_index": 12975,
+   "scores": [
+    0.1476,
+    0.0299,
+    0.0415,
+    0.0578
+   ],
+   "margin": 0.0898,
+   "selected": 0,
+   "window_s": 2.001
+  },
+  {
+   "kind": "select",
+   "frame": 1159,
+   "target": -1,
+   "freq": null,
+   "t_swap": 1674328.7450595
+  },
+  {
+   "kind": "decode",
+   "t": 1674330.1353793,
+   "end_index": 13875,
+   "scores": [
+    0.0778,
+    0.1324,
+    0.1136,
+    0.1484
+   ],
+   "margin": 0.0161,
+   "selected": -1,
+   "window_s": 1.016
+  },
+  {
+   "kind": "decode",
+   "t": 1674330.8395739,
+   "end_index": 14415,
+   "scores": [
+    0.0393,
+    0.0525,
+    0.0539,
+    0.054
+   ],
+   "margin": 0.0002,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 1674331.1924895,
+   "end_index": 14580,
+   "scores": [
+    0.0441,
+    0.0587,
+    0.0415,
+    0.0637
+   ],
+   "margin": 0.0051,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 1674331.487661,
+   "end_index": 14715,
+   "scores": [
+    0.0461,
+    0.053,
+    0.0432,
+    0.0689
+   ],
+   "margin": 0.0159,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 1674331.7996138,
+   "end_index": 14880,
+   "scores": [
+    0.0523,
+    0.0484,
+    0.049,
+    0.0489
+   ],
+   "margin": 0.0033,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 1674332.4599875,
+   "end_index": 15030,
+   "scores": [
+    0.0706,
+    0.0445,
+    0.0406,
+    0.0412
+   ],
+   "margin": 0.0261,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 1674332.8884342,
+   "end_index": 15405,
+   "scores": [
+    0.0871,
+    0.0433,
+    0.0466,
+    0.0628
+   ],
+   "margin": 0.0243,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 1674333.1946283,
+   "end_index": 15555,
+   "scores": [
+    0.1129,
+    0.0572,
+    0.0564,
+    0.0783
+   ],
+   "margin": 0.0346,
+   "selected": 0,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 1674333.4979473,
+   "end_index": 15705,
+   "scores": [
+    0.1303,
+    0.0553,
+    0.0794,
+    0.0413
+   ],
+   "margin": 0.0509,
+   "selected": 0,
+   "window_s": 2.001
+  },
+  {
+   "kind": "speller",
+   "t": 1674333.4982627,
+   "option": 0,
+   "label": "H",
+   "hint": -1,
+   "symbol": "H",
+   "text": "H"
+  },
+  {
+   "kind": "select",
+   "frame": 1445,
+   "target": 0,
+   "freq": 6.5,
+   "t_swap": 1674333.5125177
+  },
+  {
+   "kind": "decode",
+   "t": 1674333.7997144,
+   "end_index": 15840,
+   "scores": [
+    0.1362,
+    0.0478,
+    0.0855,
+    0.0428
+   ],
+   "margin": 0.0507,
+   "selected": 0,
+   "window_s": 2.001
+  },
+  {
+   "kind": "select",
+   "frame": 1506,
+   "target": -1,
+   "freq": null,
+   "t_swap": 1674334.5302807
+  },
+  {
+   "kind": "decode",
+   "t": 1674335.5090152,
+   "end_index": 16695,
+   "scores": [
+    0.064,
+    0.0592,
+    0.0572,
+    0.0391
+   ],
+   "margin": 0.0048,
+   "selected": -1,
+   "window_s": 1.538
+  },
+  {
+   "kind": "decode",
+   "t": 1674335.8117508,
+   "end_index": 16830,
+   "scores": [
+    0.0569,
+    0.0585,
+    0.0435,
+    0.0376
+   ],
+   "margin": 0.0016,
+   "selected": -1,
+   "window_s": 1.815
+  },
+  {
+   "kind": "decode",
+   "t": 1674336.4604831,
+   "end_index": 16995,
+   "scores": [
+    0.038,
+    0.081,
+    0.0416,
+    0.0551
+   ],
+   "margin": 0.0259,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 1674336.8762136,
+   "end_index": 17370,
+   "scores": [
+    0.0375,
+    0.1256,
+    0.0813,
+    0.0649
+   ],
+   "margin": 0.0444,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 1674337.3991966,
+   "end_index": 17595,
+   "scores": [
+    0.0498,
+    0.1152,
+    0.0902,
+    0.0966
+   ],
+   "margin": 0.0187,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 1674337.7590316,
+   "end_index": 17775,
+   "scores": [
+    0.0425,
+    0.1222,
+    0.0916,
+    0.0729
+   ],
+   "margin": 0.0305,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 1674338.4222511,
+   "end_index": 17925,
+   "scores": [
+    0.0427,
+    0.1195,
+    0.0995,
+    0.0775
+   ],
+   "margin": 0.02,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 1674338.8716985,
+   "end_index": 18330,
+   "scores": [
+    0.0308,
+    0.1375,
+    0.0517,
+    0.0411
+   ],
+   "margin": 0.0858,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 1674339.3437089,
+   "end_index": 18570,
+   "scores": [
+    0.0349,
+    0.1793,
+    0.0509,
+    0.0565
+   ],
+   "margin": 0.1229,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 1674339.7181841,
+   "end_index": 18750,
+   "scores": [
+    0.0219,
+    0.1921,
+    0.0472,
+    0.0427
+   ],
+   "margin": 0.1449,
+   "selected": 1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "speller",
+   "t": 1674339.7185616,
+   "option": 1,
+   "label": "H I J K L M N",
+   "hint": -1,
+   "symbol": null,
+   "text": "H"
+  },
+  {
+   "kind": "select",
+   "frame": 1819,
+   "target": 1,
+   "freq": 8.5,
+   "t_swap": 1674339.7442696
+  },
+  {
+   "kind": "decode",
+   "t": 1674340.4892064,
+   "end_index": 18945,
+   "scores": [
+    0.0232,
+    0.1802,
+    0.0526,
+    0.0409
+   ],
+   "margin": 0.1276,
+   "selected": 1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "select",
+   "frame": 1886,
+   "target": -1,
+   "freq": null,
+   "t_swap": 1674340.8593425
+  },
+  {
+   "kind": "decode",
+   "t": 1674342.2770876,
+   "end_index": 19800,
+   "scores": [
+    0.0518,
+    0.0741,
+    0.0986,
+    0.101
+   ],
+   "margin": 0.0024,
+   "selected": -1,
+   "window_s": 1.047
+  },
+  {
+   "kind": "decode",
+   "t": 1674342.8541939,
+   "end_index": 20250,
+   "scores": [
+    0.0418,
+    0.0329,
+    0.0689,
+    0.0548
+   ],
+   "margin": 0.014,
+   "selected": -1,
+   "window_s": 1.968
+  },
+  {
+   "kind": "decode",
+   "t": 1674343.3145083,
+   "end_index": 20505,
+   "scores": [
+    0.04,
+    0.0489,
+    0.0639,
+    0.0483
+   ],
+   "margin": 0.015,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 1674343.8078594,
+   "end_index": 20715,
+   "scores": [
+    0.0582,
+    0.0375,
+    0.0455,
+    0.0419
+   ],
+   "margin": 0.0126,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 1674344.397437,
+   "end_index": 20850,
+   "scores": [
+    0.0662,
+    0.0505,
+    0.0309,
+    0.0413
+   ],
+   "margin": 0.0157,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 1674344.8102143,
+   "end_index": 21240,
+   "scores": [
+    0.0942,
+    0.0655,
+    0.0502,
+    0.0593
+   ],
+   "margin": 0.0287,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 1674345.1411424,
+   "end_index": 21375,
+   "scores": [
+    0.0935,
+    0.0803,
+    0.0465,
+    0.0624
+   ],
+   "margin": 0.0132,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 1674345.4178246,
+   "end_index": 21525,
+   "scores": [
+    0.0746,
+    0.1035,
+    0.0394,
+    0.0675
+   ],
+   "margin": 0.0289,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 1674346.3174899,
+   "end_index": 21765,
+   "scores": [
+    0.0509,
+    0.0794,
+    0.0358,
+    0.0497
+   ],
+   "margin": 0.0285,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 1674346.7467365,
+   "end_index": 22155,
+   "scores": [
+    0.0413,
+    0.0455,
+    0.0492,
+    0.0594
+   ],
+   "margin": 0.0102,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 1674347.0893602,
+   "end_index": 22350,
+   "scores": [
+    0.049,
+    0.0483,
+    0.0362,
+    0.0739
+   ],
+   "margin": 0.0249,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 1674347.4315405,
+   "end_index": 22500,
+   "scores": [
+    0.0637,
+    0.0472,
+    0.0612,
+    0.0604
+   ],
+   "margin": 0.0025,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 1674347.6985444,
+   "end_index": 22635,
+   "scores": [
+    0.0663,
+    0.0605,
+    0.07,
+    0.0475
+   ],
+   "margin": 0.0038,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 1674348.7115475,
+   "end_index": 23145,
+   "scores": [
+    0.137,
+    0.0483,
+    0.0564,
+    0.0397
+   ],
+   "margin": 0.0806,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 1674349.1011221,
+   "end_index": 23310,
+   "scores": [
+    0.1333,
+    0.0574,
+    0.0488,
+    0.0354
+   ],
+   "margin": 0.0759,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 1674349.4575359,
+   "end_index": 23460,
+   "scores": [
+    0.1266,
+    0.0729,
+    0.0551,
+    0.0255
+   ],
+   "margin": 0.0537,
+   "selected": 0,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 1674349.7273332,
+   "end_index": 23640,
+   "scores": [
+    0.1023,
+    0.0672,
+    0.0495,
+    0.034
+   ],
+   "margin": 0.0351,
+   "selected": 0,
+   "window_s": 2.001
+  },
+  {
+   "kind": "speller",
+   "t": 1674349.7277224,
+   "option": 0,
+   "label": "H I J",
+   "hint": -1,
+   "symbol": null,
+   "text": "H"
+  },
+  {
+   "kind": "select",
+   "frame": 2419,
+   "target": 0,
+   "freq": 6.5,
+   "t_swap": 1674349.7438856
+  },
+  {
+   "kind": "decode",
+   "t": 1674350.7157812,
+   "end_index": 24090,
+   "scores": [
+    0.0987,
+    0.0618,
+    0.0728,
+    0.0644
+   ],
+   "margin": 0.0258,
+   "selected": 0,
+   "window_s": 2.001
+  },
+  {
+   "kind": "select",
+   "frame": 2513,
+   "target": -1,
+   "freq": null,
+   "t_swap": 1674351.3091511
+  },
+  {
+   "kind": "decode",
+   "t": 1674352.9722504,
+   "end_index": 25215,
+   "scores": [
+    0.0601,
+    0.1201,
+    0.0927,
+    0.0942
+   ],
+   "margin": 0.0259,
+   "selected": -1,
+   "window_s": 1.661
+  },
+  {
+   "kind": "decode",
+   "t": 1674353.6087848,
+   "end_index": 25515,
+   "scores": [
+    0.0437,
+    0.1193,
+    0.0551,
+    0.0686
+   ],
+   "margin": 0.0508,
+   "selected": -1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 1674353.8844173,
+   "end_index": 25665,
+   "scores": [
+    0.0611,
+    0.1225,
+    0.0607,
+    0.0772
+   ],
+   "margin": 0.0453,
+   "selected": 1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 1674354.690863,
+   "end_index": 25845,
+   "scores": [
+    0.048,
+    0.1162,
+    0.0572,
+    0.0977
+   ],
+   "margin": 0.0184,
+   "selected": 1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 1674355.1082655,
+   "end_index": 26250,
+   "scores": [
+    0.0405,
+    0.1902,
+    0.0841,
+    0.0309
+   ],
+   "margin": 0.1061,
+   "selected": 1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "decode",
+   "t": 1674355.3694562,
+   "end_index": 26385,
+   "scores": [
+    0.0231,
+    0.169,
+    0.0823,
+    0.0322
+   ],
+   "margin": 0.0867,
+   "selected": 1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "speller",
+   "t": 1674355.3696495,
+   "option": 1,
+   "label": "I",
+   "hint": -1,
+   "symbol": "I",
+   "text": "HI"
+  },
+  {
+   "kind": "select",
+   "frame": 2758,
+   "target": 1,
+   "freq": 8.5,
+   "t_swap": 1674355.3928424
+  },
+  {
+   "kind": "decode",
+   "t": 1674355.8506499,
+   "end_index": 26625,
+   "scores": [
+    0.0422,
+    0.1219,
+    0.0909,
+    0.057
+   ],
+   "margin": 0.0309,
+   "selected": 1,
+   "window_s": 2.001
+  },
+  {
+   "kind": "select",
+   "frame": 2826,
+   "target": -1,
+   "freq": null,
+   "t_swap": 1674356.524592
+  },
+  {
+   "kind": "aborted",
+   "frame": 2969,
+   "drops": 3
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+1 session(s), 32 trials, 4 frequencies 7, 9, 12.5, 15 Hz, timing: host clock
+
+SNR (noise = 1). 'own' = during that frequency's trials, 'other' = during the other trials (control)
+              |    at f, own trials     |     at f      |     at 2f    
+  freq trials |    Oz    O1    O2   POz |    own  other |    own  other
+  7.00      8 |   4.6   1.9   1.9   1.5 |    2.5    1.1 |   13.6    1.0
+  9.00      8 |   4.2   1.1   1.7   1.4 |    2.1    1.1 |   15.6    1.7
+ 12.50      8 |   5.5   1.9   2.0   1.1 |    2.6    0.9 |   10.0    1.1
+ 15.00      8 |   5.7   1.5   2.5   1.9 |    2.9    1.1 |    9.9    2.7
+
+Decoding which frequency was shown (chance 25%)
+  window    1.0s    2.0s    3.0s    3.9s
+   fbcca     25%      97%     100%     100% 
+     cca     94%     100%     100%     100% 
+
+FBCCA confusion at 3.9 s (rows: shown, columns: decoded)
+              7      9   12.5     15
+      7       8      0      0      0
+      9       0      8      0      0
+   12.5       0      0      8      0
+     15       0      0      0      8
+
+note: train-20261120-011654: no photodiode signal: trial onsets from the host clock (about 10-20 ms)

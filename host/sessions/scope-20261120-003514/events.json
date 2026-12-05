@@ -1,0 +1,141 @@
+{
+ "meta": {
+  "source": "scope",
+  "link": "BLE EA:44:D8:93:0F:13",
+  "mux": "normal",
+  "freq": null,
+  "vin_mvpp": null,
+  "note": "",
+  "flicker": 15.0,
+  "waveform": "square",
+  "started": "20261120-003514",
+  "channels": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "gain_codes": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "fs": 488.28125,
+  "status_at_start": {
+   "fw_version": 1,
+   "flags": 43,
+   "osr_code": 6,
+   "battery_mv": 3754,
+   "adc_id": 10241,
+   "clkin_khz": 8000,
+   "sample_count": 14,
+   "dropped": 0,
+   "crc_errors": 0,
+   "ch_mask": 31,
+   "error": 0,
+   "gain": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "mux": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "status": {
+   "fw_version": 1,
+   "flags": 43,
+   "osr_code": 6,
+   "battery_mv": 3747,
+   "adc_id": 10241,
+   "clkin_khz": 8000,
+   "sample_count": 47843,
+   "dropped": 0,
+   "crc_errors": 0,
+   "ch_mask": 31,
+   "error": 0,
+   "gain": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "mux": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "ina_gain": 501.0,
+  "pd_channel": 4,
+  "eeg_channels": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "samples": 48120,
+  "seconds": 98.54976
+ },
+ "events": [
+  {
+   "kind": "refresh",
+   "hz": 60.00065886105643,
+   "measured_hz": 60.02311587310459,
+   "nominal_hz": 60.00065886105643,
+   "mode": "flicker"
+  },
+  {
+   "kind": "flicker",
+   "freq": 15.0,
+   "waveform": "square",
+   "on": true,
+   "uneven": false,
+   "refresh": 60.00065886105643,
+   "t_swap": 680481.5858341,
+   "drops": 0
+  },
+  {
+   "kind": "flicker",
+   "freq": 5.0,
+   "waveform": "square",
+   "on": true,
+   "uneven": false,
+   "refresh": 60.00065886105643,
+   "t_swap": 680541.7300282,
+   "drops": 109
+  },
+  {
+   "kind": "flicker_closed",
+   "t_swap": 680576.5067602,
+   "drops": 190
+  }
+ ]
+}

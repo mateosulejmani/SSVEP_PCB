@@ -1,0 +1,2 @@
+HELLO
+typed 'HELLO' in 85 s: 15 choices (5.7 s each), 15 as hinted (100%), 3.5 characters/min, ITR 21.1 bits/min
